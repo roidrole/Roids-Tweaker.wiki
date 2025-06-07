@@ -1,4 +1,4 @@
-Index
+# **Index**
 ## Mods
 * Baubles
 * Blood Magic
