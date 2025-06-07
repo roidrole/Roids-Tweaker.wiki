@@ -17,7 +17,7 @@
 
 ## ZenScript Expansions
 * [Arrays](https://github.com/roidrole/Roids-Tweaker/wiki/Arrays)
-* [DataUtils](https://github.com/roidrole/Roids-Tweaker/wiki/DataUtils)
-* [DateUtils](https://github.com/roidrole/Roids-Tweaker/wiki/DateUtils)
+* [DataUtil](https://github.com/roidrole/Roids-Tweaker/wiki/DataUtil)
+* [DateUtil](https://github.com/roidrole/Roids-Tweaker/wiki/DateUtil)
 * [Raw Logger](https://github.com/roidrole/Roids-Tweaker/wiki/RawLogger)
 * [Recipe Pattern](https://github.com/roidrole/Roids-Tweaker/wiki/RecipePattern)
