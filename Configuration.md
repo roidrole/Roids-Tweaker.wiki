@@ -1,0 +1,66 @@
+# ConfigReader
+A class used to read a config file. 
+It is recommended to save the file in a value if to be used again
+
+importing class : 
+```ZenScript
+import mods.roidtweaker.config.Reader;
+```
+## Methods
+Only has a single method : 
+Method | Description | Return Type
+--- | --- | ---
+getConfigFile(String path) | gets or creates a config file, starting from the instance folder. If you want to target a file in the config folder, you must prepent ```config/```. The file must end in .cfg | [IConfigFile](https://github.com/roidrole/Roids-Tweaker/wiki/Configuration#iconfigfile)
+getConfig(String path) | exactly the same, but a different name | [IConfigFile](https://github.com/roidrole/Roids-Tweaker/wiki/Configuration#iconfigfile)
+
+## Example·s
+Gets the config file located in myPack/config/coolmod/type1.cfg
+```ZenScript
+val file as IConfig = Reader.getConfigFile("config/coolmod/type1.cfg");
+```
+
+# IConfigFile
+The file in which the config is stores. It targets an actual file
+
+## Methods
+All methods get a value from the config file. Example follow
+
+Method | Return Type
+---|---
+getBool | bool
+getBoolean | bool
+getString | string
+getInt | int
+getDouble | double
+getLong | long
+getBooleanArray | bool[]
+getStringArray | string[]
+getIntArray | int[]
+
+They also all have the same parameters : 
+```ZenScript
+file.getString(category as string, name as string, @Optional defaultvalue as [Insert Return Type], @Optional comment as string)
+```
+Here is what they mean : 
+Parameter | Description
+--- | ---
+category | The category of the config you are looking for. Separate subcategories by ```.```
+name | The name of the config option
+defaultValue | If there is no config option already, will set this one. If omitted and the option doesn't exist, will throw an error
+comment | When creating a config option, the comment to use
+
+## Example Config File
+```properties
+nice_category{ 
+    subcat1{
+        #Useful Comment
+        name="Value we want to see"
+    }
+    subcat2{
+    }
+}
+```
+
+To **access** the value, you must call ```file.getString("nice_category.subcat1", "name")```
+
+To **create** the value, you must call ```file.getString("nice_category.subcat1", "name", "Value we want to see", "Useful Comment")```
