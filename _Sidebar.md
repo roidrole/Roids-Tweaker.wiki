@@ -1,6 +1,6 @@
 # **Index**
 ## Mods
-* Baubles
+* [Baubles](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles-Integration.md)
 * Blood Magic
 * Forge
   * Energy Storage
