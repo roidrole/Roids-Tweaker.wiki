@@ -1,3 +1,4 @@
+# EMCManager
 Allows you to manage ProjectE's EMC values in CraftTweaker.
 This only works if you have ProjectE installed.
 
@@ -49,3 +50,18 @@ print("emc: " + <minecraft:gold_ingot>.emc); // Prints 2048, which is the defaul
 EMCManager.mapEMC(); // Note: this method takes a long time to run, don't call it for too many times
 print("emc: " + <minecraft:gold_ingot>.emc); // Prints 6666
 ```
+
+# FuelManager
+Allows you to set custom ProjectE fuels (items whose EMC recharge items and can be upgraded in an EMC collector
+
+Importing class
+``` ZenScript
+import mods.ctintegration.projecte.FuelManager;
+```
+
+## Methods
+Method | Description
+--- | ---
+static void addFuel(IIngredient item) | Adds the IIngredient (must be an ItemStack) to ProjectE's fuel list
+static void removeDefaults() | Stops ProjectE form adding its default fuels (recommended over removeFuel)
+static void removeFuel(IIngredient item) | Removes a fuel form ProjectE's fuel list
