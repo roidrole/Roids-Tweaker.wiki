@@ -50,7 +50,11 @@ print("emc: " + <minecraft:gold_ingot>.emc); // Prints 2048, which is the defaul
 EMCManager.mapEMC(); // Note: this method takes a long time to run, don't call it for too many times
 print("emc: " + <minecraft:gold_ingot>.emc); // Prints 6666
 ```
-# ------------------------------------------------------
+
+----------------------------------------------------
+----------------------------------------------------
+----------------------------------------------------
+
 # FuelManager
 Allows you to set custom ProjectE fuels (items whose EMC recharge items and can be upgraded in an EMC collector
 
