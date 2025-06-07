@@ -4,6 +4,7 @@
 * [Blood Magic](https://github.com/roidrole/Roids-Tweaker/wiki/BloodMagic-Integration)
 * Forge
   * [Energy Storage](https://github.com/roidrole/Roids-Tweaker/wiki/Energy-Storage)
+  * [Config files](https://github.com/roidrole/Roids-Tweaker/wiki/Configuration)
 * [FTB Money](https://github.com/roidrole/Roids-Tweaker/wiki/FTBMoney-Integration)
 * [GameStages](https://github.com/roidrole/Roids-Tweaker/wiki/GameStages-Integration)
 * Minecraft
