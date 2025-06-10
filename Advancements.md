@@ -7,30 +7,30 @@ Import:
 import mods.ctintegration.advancement.AdvancementHelper;
 ```
 
-Method | Description
---- | ---
-static IAdvancement getAdvancementById(IServer server, String id) | Get an IAdvancement with the given id, may return null.
-static List<IAdvancement> getAdvancements(IServer server) | Get a list of all advancements
+| Method                                                            | Description                                             |
+|-------------------------------------------------------------------|---------------------------------------------------------|
+| static IAdvancement getAdvancementById(IServer server, String id) | Get an IAdvancement with the given id, may return null. |
+| static List<IAdvancement> getAdvancements(IServer server)         | Get a list of all advancements                          |
 
 ## IAdvancement
 ```ZenScript
 import mods.ctintegration.advancement.IAdvancement;
 ```
-Getter | return type | description
---- | --- | ---
-id | String | resource location of the advancement
-displayText | ITextComponent |
-title | ITextComponent |
-description | ITextComponent |
-requirements | String[][] |
-requirementCount | int | 
-children | List<IAdvancement> | 
-criterion | List<String> | 
-parent | IAdvancement | 
+| Getter           | return type        | description                          |
+|------------------|--------------------|--------------------------------------|
+| id               | String             | resource location of the advancement |
+| displayText      | ITextComponent     |                                      |
+| title            | ITextComponent     |                                      |
+| description      | ITextComponent     |                                      |
+| requirements     | String[][]         |                                      |
+| requirementCount | int                |                                      |
+| children         | List<IAdvancement> |                                      |
+| criterion        | List<String>       |                                      |
+| parent           | IAdvancement       |                                      |
 
-Method | Description
---- | ---
-void applyRewards(IPlayer player) | Give the advancement rewards to a player
+| Method                            | Description                              |
+|-----------------------------------|------------------------------------------|
+| void applyRewards(IPlayer player) | Give the advancement rewards to a player |
 
 ## IAdvancementProgress
 Indicates the progress of an advancement.
@@ -41,23 +41,23 @@ Import:
 ```ZenScript
 import mods.ctintegration.advancement.IAdvancementProgress;
 ```
-Method | Description
---- | ---
-boolean isDone() | 
-boolean hasProgress() | 
-boolean grantCriterion(String criterion) | 
-boolean revokeCriterion(String criterion) | 
-List<String> getCompletedCriteria() | 
-List<String> getRemainingCriteria() | 
-float getPercent() | 
-String getProgressText() | 
-boolean isCriterionObtained(String criterion) | 
-IDate getCriterionObtainedDate(String criterion) | 
-IDate getFirstProgressDate(String criterion) | 
-void obtainCriterion(String criterion) | 
-void resetCriterion(String criterion) | 
-boolean setCompleted() | 
-void resetAll() | 
+| Method                                           | Description |
+|--------------------------------------------------|-------------|
+| boolean isDone()                                 |             |
+| boolean hasProgress()                            |             |
+| boolean grantCriterion(String criterion)         |             |
+| boolean revokeCriterion(String criterion)        |             |
+| List<String> getCompletedCriteria()              |             |
+| List<String> getRemainingCriteria()              |             |
+| float getPercent()                               |             |
+| String getProgressText()                         |             |
+| boolean isCriterionObtained(String criterion)    |             |
+| IDate getCriterionObtainedDate(String criterion) |             |
+| IDate getFirstProgressDate(String criterion)     |             |
+| void obtainCriterion(String criterion)           |             |
+| void resetCriterion(String criterion)            |             |
+| boolean setCompleted()                           |             |
+| void resetAll()                                  |             | 
 
 
 

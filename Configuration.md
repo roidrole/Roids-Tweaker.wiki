@@ -25,17 +25,17 @@ The file in which the config is stores. It targets an actual file
 ## Methods
 All methods get a value from the config file. Example follow
 
-Method | Return Type
----|---
-getBool | bool
-getBoolean | bool
-getString | string
-getInt | int
-getDouble | double
-getLong | long
-getBooleanArray | bool[]
-getStringArray | string[]
-getIntArray | int[]
+| Method          | Return Type |
+|-----------------|-------------|
+| getBool         | bool        |
+| getBoolean      | bool        |
+| getString       | string      |
+| getInt          | int         |
+| getDouble       | double      |
+| getLong         | long        |
+| getBooleanArray | bool[]      |
+| getStringArray  | string[]    |
+| getIntArray     | int[]       |
 
 They also all have the same parameters : 
 ```ZenScript
@@ -50,7 +50,7 @@ defaultValue | If there is no config option already, will set this one. If omitt
 comment | When creating a config option, the comment to use
 
 ## Example Config File
-```properties
+```yaml
 nice_category{ 
     subcat1{
         #Useful Comment

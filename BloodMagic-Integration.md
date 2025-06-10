@@ -9,7 +9,7 @@ public void hurtPlayer(IPlayer player, float syphon) |
 public IPlayer getCachedPlayer() | 
 public void clear() | 
 
-Getter | Getter Return Type | Setter | Setter Parameters | Description
---- | --- | --- | --- | ---
-orbTier | int | orbTier | int |
-currentEssence | int | currentEssence | int | Also known as LP
+| Getter         | Getter Return Type | Setter         | Setter Parameters | Description      |
+|----------------|--------------------|----------------|-------------------|------------------|
+| orbTier        | int                | orbTier        | int               |                  |
+| currentEssence | int                | currentEssence | int               | Also known as LP |
