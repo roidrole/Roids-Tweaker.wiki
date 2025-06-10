@@ -1,3 +1,4 @@
+Allows to access other mods' config or create your own
 # ConfigReader
 A class used to read a config file. 
 It is recommended to save the file in a value if to be used again
