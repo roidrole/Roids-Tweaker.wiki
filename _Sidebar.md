@@ -10,6 +10,7 @@
 * Minecraft
   * [Advancements](https://github.com/roidrole/Roids-Tweaker/wiki/Advancements)
   * [Anvil](https://github.com/roidrole/Roids-Tweaker/wiki/Anvil)
+  * [Villager Trades](https://github.com/roidrole/Roids-Tweaker/wiki/Villager)
   * [Vanilla Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion)
 * [Nyx](https://github.com/roidrole/Roids-Tweaker/wiki/Nyx-Integration)
 * [ProjectE](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE-Integration)
