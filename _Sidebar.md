@@ -5,6 +5,7 @@
 * Forge
   * [Energy Storage](https://github.com/roidrole/Roids-Tweaker/wiki/Energy-Storage)
   * [Config files](https://github.com/roidrole/Roids-Tweaker/wiki/Configuration)
+  * [Registry Blacklist](https://github.com/roidrole/Roids-Tweaker/wiki/Registries)
 * [FTB Money](https://github.com/roidrole/Roids-Tweaker/wiki/FTBMoney-Integration)
 * [GameStages](https://github.com/roidrole/Roids-Tweaker/wiki/GameStages-Integration)
 * Minecraft

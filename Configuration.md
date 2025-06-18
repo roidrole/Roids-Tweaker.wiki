@@ -5,7 +5,7 @@ It is recommended to save the file in a value if to be used again
 
 importing class : 
 ```ZenScript
-import mods.roidtweaker.config.Reader;
+import mods.roidtweaker.forge.config.Reader;
 ```
 ## Methods
 Only has a single method : 
