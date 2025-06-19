@@ -41,8 +41,10 @@ All parameters using IIngredients will pick a random ItemStack from the item lis
 
 ### Basic
 ```ZenScript
-addTrade(level as int, sell as IIngredient, buy1 as IIngredient, @Optional buy2 as IIngredient, @Optional function(random as IRandom, sell as IIngredient) as IItemStack);
+addTrade(level as int, sell as IIngredient, buy1 as IIngredient, @Optional buy2 as IIngredient, @Optional getOutput as function(random as IRandom, sell as IIngredient) as IItemStack);
 ```
+The sell parameter of the getOutput function is just the sell parameter of the addTrade
+
 ### Enchanted item output
 Will pick a random level between min and max and enchant the output (like an enchanting table would)
 ```ZenScript
