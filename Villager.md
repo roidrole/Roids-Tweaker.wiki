@@ -39,7 +39,7 @@ The basic method for adding trades is the following :
 ```ZenScript
 addTrade(level as int, sell as IIngredient, buy1 as IIngredient, @Optional(null) buy2 as IIngredient)
 ```
-The mod will create a trade with a random ItemStack matching the provided Ingredients. As such, the only supported IIngredient method is the .or()
+The mod will create a trade with a random ItemStack matching the provided Ingredients. As such, the only supported IIngredient method is the .or(). This also supports meta wildcards
 
 There are also two additional methods acting as shortcuts. They take the same parameters as the above. I will only list extra optional parameters : 
 
