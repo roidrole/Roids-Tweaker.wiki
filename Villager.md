@@ -3,7 +3,7 @@ Allows Addition and removal of villager professions, careers and trades. Compris
 # Foreword
 First, if you don't know how Minecraft villagers work under the hood, we'll need to define a few terms : 
 - Profession : any appearance a villager can take. In vanilla, that is the color of the robe. In CT, it is reference with a string namespace:path, like minecraft:farmer. You can get them with /ct villager professions
-- Career : Determines the name of the villager and its trade pool. It belongs to a profession. In CT, it is referred to by its name as string. You can get them by running /ct villager careers
+- Career : Determines the name of the villager and its trade pool. It belongs to a profession. In CT, it is referred to by its name as string. You can get them by running /ct villager careers. If adding one, you should add a lang entry for entity.Villager.INSERT_career_NaMe
 - Level : Much like in 1.14+, villagers in 1.12.2 get XP for each trade and eventually level up. The process of levelling up is how a villager unlocks new trades. There is no maximal level a villager could have. They start at level 1.
 - Trade : Trades belong to both a career and a level, and consist of a function(merchant, recipeList, random). The items in the trade have to be ItemStacks, but can be chosen randomly when the trade is added to a villager (that is what happens when you add a trade using an IIngredient)
 
@@ -27,9 +27,6 @@ import mods.roidtweaker.minecraft.villager.Villager;
 | removeCareer     | career as string                                                               | Prevents any career with this name from being registered.                                                                                                                       |
 | getCareer        | profession as string, careerIndex as int                                       | returns an IVillagerCareer object corresponding to the given profession and career id. Index is relative to the state of the registry after all removals, but otherwise current |
 | getCareer        | profession as string, career as string                                         | Idem, but will try to find a profession whose name matches provided by looping through all.                                                                                     |
-Note that the profession as string parameter takes the namespace:path format, ie minecraft:butcher
-
-When adding a career, you should add a lang key for entity.Villager.INSERT_career_NaMe
 
 # IVillagerCareer
 Represents a Villager Career. Is used to add trades. It is recommended to save this object to a value if adding multiple
@@ -40,18 +37,30 @@ import mods.roidtweaker.minecraft.villager.IVillagerCareer;
 ```
 
 ## Adding trades
-The basic method for adding trades is the following : 
+All parameters using IIngredients will pick a random ItemStack from the item list when generating a trade 
+
+### Basic
 ```ZenScript
-addTrade(level as int, sell as IIngredient, buy1 as IIngredient, @Optional(null) buy2 as IIngredient)
+addTrade(level as int, sell as IIngredient, buy1 as IIngredient, @Optional buy2 as IIngredient, @Optional function(random as IRandom, sell as IIngredient) as IItemStack);
 ```
-The mod will create a trade with a random ItemStack matching the provided Ingredients. As such, the only supported IIngredient method is the .or(). This also supports meta wildcards
+### Enchanted item output
+Will pick a random level between min and max and enchant the output (like an enchanting table would)
+```ZenScript
+addTradeForEnchantedItem(level as int, sell as IIngredient, buy1 as IIngredient, @Optional buy2 as IIngredient, @Optional minLevel as int = 5, @Optional maxLevel as int = 20);
+```
 
-There are also two additional methods acting as shortcuts. They take the same parameters as the above. I will only list extra optional parameters : 
+### Potion item output
+Will populate the chosen output's Potion tag with a random element from the provided array if specified, or from all registered potion types otherwise
+```ZenScript
+addTradeForPotionItem(level as int, sell as IIngredient, buy1 as IIngredient, @Optional buy2 as IIngredient, @Optional potionKeys as string[]);
+```
 
-| method                   | Extra Optional Parameters        | Description                                                                                                            |
-|--------------------------|----------------------------------|------------------------------------------------------------------------------------------------------------------------|
-| addTradeForEnchantedItem | minLevel as int, maxLevel as int | Randomly enchants the output with an enchantment level chosen at random between min and max                            |
-| addTradeForPotionItem    | potionKeys as string[]           | Will populate the Potion:"" tag of the output with a random potion id from the array, or all registered if unspecified |
+### Advanced
+If you need more control, take this method
+```ZenScript
+addTradeAdvanced(level as int, function(random as IRandom) as IItemStack[]);
+```
+The provided function should output an IItemStack[] of length 3 containing, in this order, [sell, buy1, buy2]. To disable the recipe, return an array of incorrect length or with a null output
 
 ## Removing trades
 | method      | Parameters                                     | Description                                                                                                                                                                |
