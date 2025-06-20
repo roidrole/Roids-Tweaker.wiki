@@ -8,6 +8,7 @@
   * [Registry Blacklist](https://github.com/roidrole/Roids-Tweaker/wiki/Registries)
 * [FTB Money](https://github.com/roidrole/Roids-Tweaker/wiki/FTBMoney-Integration)
 * [GameStages](https://github.com/roidrole/Roids-Tweaker/wiki/GameStages-Integration)
+* [Mekanism](https://github.com/roidrole/Roids-Tweaker/wiki/Mekanism)
 * Minecraft
   * [Advancements](https://github.com/roidrole/Roids-Tweaker/wiki/Advancements)
   * [Anvil](https://github.com/roidrole/Roids-Tweaker/wiki/Anvil)
