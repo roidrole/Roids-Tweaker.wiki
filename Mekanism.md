@@ -17,13 +17,13 @@ Import:
 ```ZenScript
 import mods.mekatweaker.GasFactory;
 ```
-This class has two method, which both return a GasRepresentation, acting like a builder
+This class has three method, which both return a GasRepresentation, acting like a builder
 
-| Method                                               | Description                                                                                              |
-|------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| createGas(fluid as ILiquidStack)                     | Returns a new gasRepresentation based on the fluid                                                       |
-| createGas(unlocalizedName as string, icon as string) | Returns a new gasRepresentation with the specified unlocalizedName and icon                              |
-| createGas(unlocalizedName as string, color as int)   | Returns a new gasRepresentation with the specified unlocalizedName, a defaultt icon tinted by this color |
+| Method                                               | Description                                                                                             |
+|------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
+| createGas(fluid as ILiquidStack)                     | Returns a new gasRepresentation based on this fluid                                                     |
+| createGas(unlocalizedName as string, icon as string) | Returns a new gasRepresentation with the specified unlocalizedName and icon                             |
+| createGas(unlocalizedName as string, color as int)   | Returns a new gasRepresentation with the specified unlocalizedName, a default icon tinted by this color |
 
 ## GasRepresentation
 Import :
@@ -41,4 +41,4 @@ This class is used to hold the Gas you are creating before registering it. It ha
 | icon           | Texture of the gas. You can use setIcon(domain as String, path as String) or setIcon(path as string) to use the default domain |
 | iconFlow       | Idem, but for the fluid created when flowing                                                                                   |
 
-Once you are done editing (and if oyu are not editing), don't forget to GasObject.register();
+Once you are done editing (and if you are not editing), don't forget to GasObject.register();
