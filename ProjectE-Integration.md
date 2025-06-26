@@ -1,5 +1,5 @@
 # EMCManager
-Allows you to manage ProjectE's EMC values in CraftTweaker.
+Allows managing ProjectE's EMC values in CraftTweaker.
 This only works if you have ProjectE installed.
 
 Importing class
@@ -56,7 +56,7 @@ print("emc: " + <minecraft:gold_ingot>.emc); // Prints 6666
 ----------------------------------------------------
 
 # FuelManager
-Allows you to set custom ProjectE fuels (items whose EMC recharge items and can be upgraded in an EMC collector
+Allows setting custom ProjectE fuels (items whose EMC recharge items and can be upgraded in an EMC collector
 
 Importing class
 ``` ZenScript

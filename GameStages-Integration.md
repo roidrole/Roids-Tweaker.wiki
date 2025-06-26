@@ -1,4 +1,4 @@
-You can now listen to events that are related to Game Stages.
+Allows listening to events related to Game Stages.
 
 ## IEventManager expansion
 You can call these methods with the ```events``` global keyword.

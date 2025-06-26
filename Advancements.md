@@ -1,4 +1,4 @@
-You can manipulate advancements in vanilla or advancements added by other mods.
+Allows manipulation of advancements (vanilla and modded).
 ## AdvancementHelper
 This is needed to get advancements by ID.
 

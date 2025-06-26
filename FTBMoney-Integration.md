@@ -1,4 +1,4 @@
-Currently allows you to manipulate the money value that a player has.
+Allows manipulation of the money value a player has.
 ## IPlayer Expansion
 You can call these methods on an IPlayer instance.
 

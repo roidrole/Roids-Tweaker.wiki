@@ -1,4 +1,4 @@
-Class allowing to blacklist registry objects from being loaded.
+Allows blacklisting registry objects from being loaded.
 
 Basically taken from StellarCore, but adapted to work with ZenScript
 
