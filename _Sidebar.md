@@ -15,6 +15,7 @@
   * [Anvil](https://github.com/roidrole/Roids-Tweaker/wiki/Anvil)
   * [Vanilla Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion) 
   * [Villager Trades](https://github.com/roidrole/Roids-Tweaker/wiki/Villager)
+  * [Game Rules](https://github.com/roidrole/Roids-Tweaker/wiki/Gamerules)
 * [Nyx](https://github.com/roidrole/Roids-Tweaker/wiki/Nyx-Integration)
 * [ProjectE](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE-Integration)
 * [Scaling Health](https://github.com/roidrole/Roids-Tweaker/wiki/ScalingHealth-Integration)
