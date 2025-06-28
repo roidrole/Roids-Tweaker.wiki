@@ -8,6 +8,7 @@
   * [Registry Blacklist](https://github.com/roidrole/Roids-Tweaker/wiki/Registries)
 * [FTB Money](https://github.com/roidrole/Roids-Tweaker/wiki/FTBMoney-Integration)
 * [GameStages](https://github.com/roidrole/Roids-Tweaker/wiki/GameStages-Integration)
+* [Immersive Engineering](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering)
 * [Mekanism](https://github.com/roidrole/Roids-Tweaker/wiki/Mekanism)
 * Minecraft
   * [Advancements](https://github.com/roidrole/Roids-Tweaker/wiki/Advancements)
@@ -19,6 +20,7 @@
 * [Scaling Health](https://github.com/roidrole/Roids-Tweaker/wiki/ScalingHealth-Integration)
 * [Serene Seasons](https://github.com/roidrole/Roids-Tweaker/wiki/SereneSeasons-Integration)
 * [Thaumcraft](https://github.com/roidrole/Roids-Tweaker/wiki/Thaumcraft-Integration)
+* [Thermal Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Thermal-Expansion)
 
 ## ZenScript Expansions
 * [Arrays](https://github.com/roidrole/Roids-Tweaker/wiki/Arrays)

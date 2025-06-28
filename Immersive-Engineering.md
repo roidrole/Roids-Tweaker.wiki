@@ -1,0 +1,57 @@
+The official IE CT support lacks a few features. This aims to fix this.
+
+Features : 
+- Arc Furnace
+- Garden Cloche
+- IWorld Expansion (Mineral Mix)
+- Metal Press
+- Slag Replacement
+
+## Arc Furnace
+
+Import : 
+```ZenScript
+mods.immersiveengineering.ArcFurnace
+```
+
+| Method                | Parameters                | Description                                                                                |
+|-----------------------|---------------------------|--------------------------------------------------------------------------------------------|
+| addRecycling          | ingredient as IIngredient | Adds the ingredient to the recycling whitelist. IE will add its default recipes afterwards |
+| removeRecyclingOutput | IIngredient ingredient    | Prevents any recycling recipe which would have this output                                 |
+
+## Garden Cloche
+Import :
+```ZenScript
+mods.roidtweaker.immersiveengineering.GardenCloche
+```
+| Method                  | Parameters                                                                                                                    | Description                                                                                                                                            |
+|-------------------------|-------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| addFertilizer           | fertilizer as IIngredient, multiplier as float                                                                                | Works with any IIngredient, including ILiquidStack and ItemConditions                                                                                  |
+| addFertilizer           | fertilizer as IIngredient, multiplier as function(fertilizer as IIngredient, seed as IItemStack, soil as IItemStack) as float | IE will call this function when it needs the multiplier. its first parameter is always IItemStack or ILiquidStack                                      |
+| RemoveFertilizer        | fertilizer as IIngredient                                                                                                     | fertilizer must be convertible to List<IItemStack> or List<IFluidStack>. Loops through the list and removes all FertilizerHandlers matching this stack |
+| clearFertilizers        | @Optional Boolean restrictionReadWiki                                                                                         | if false, only fluids ; if true, only items ; if unspecified, both                                                                                     |
+| listAllFluidFertilizers |                                                                                                                               | Returns a List<String> containing fluidFertilizers. Kept for ZenCloche parity. Do not call this in your scripts.                                       |
+| listAllCrops            |                                                                                                                               | Returns a List<String> containing crops. Kept for ZenCloche parity. Do not call this in your scripts.                                                  |
+| addPlantHandler         | type as string                                                                                                                | You can add a plant handler. Not sure why you would want to do that.                                                                                   |
+| addCrop                 | type as string, seed as IIngredient, drops as IItemStack[], @Optional soil as IIngredient, @Optional display as IBlock        | Default registered types are "crop", "stem" and "stacking", default soil is dirt, default display is crop                                              |
+| addCrop                 | type as string, seed as IIngredient, drops as IItemStack[], soil as IIngredient, display as IBlockState                       | Same, but you can specify the blockstate instead of having the block's default state                                                                   |
+| removeCrop              | crop as IIngredient, @Optional type as string                                                                                 | If type is unspecified, will be removed from all types having this seed.                                                                               |
+| setSoilTexture          | soil as IIngredient, texture as string                                                                                        | Supports IOreDictEntry and IItemStack. The texture string should have the format namespace:path                                                        |
+
+
+## Metal Press Expansion
+Allows NBT-sensitive recipes
+Import :
+```ZenScript
+mods.immersiveengineering.MetalPress
+```
+| Method       | Parameters                                                                    |
+|--------------|-------------------------------------------------------------------------------|
+| addRecipeNBT | output as IItemStack, input as IIngredient, mold as IItemStack, energy as int |
+
+## SlagReplacer
+Allows easy replacement of slag in Blast Furnace and Arc Furnace recipes (all default IE recipes with slag)
+
+| Method  | Parameters                                                                        | Description                                                                                                                                                                             |
+|---------|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| setSlag | slag as IItemStack, @Optional filter as IIngredient, @Optional filterBy as String | Filter defaults to <*> ; filterBy accepts OUTPUT and SLAG, defaulting to OUTPUT. Loops through all registered recipes, testing them against the filter and editing the recipe if needed |
