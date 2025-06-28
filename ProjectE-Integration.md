@@ -52,8 +52,6 @@ print("emc: " + <minecraft:gold_ingot>.emc); // Prints 6666
 ```
 
 ----------------------------------------------------
-----------------------------------------------------
-----------------------------------------------------
 
 # FuelManager
 Allows setting custom ProjectE fuels (items whose EMC recharge items and can be upgraded in an EMC collector

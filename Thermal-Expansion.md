@@ -1,13 +1,13 @@
 Expansion on ModTweaker ZenClasses for missing machines
 
 Supported machines are : 
-- Collector
-- Extruder
-- Fisher
-- Induction Smelter
-- Pulverizer
-- Redstone Furnace
-- Tapper
+- [Collector](https://github.com/roidrole/Roids-Tweaker/wiki/Thermal-Expansion#collector)
+- [Extruder](https://github.com/roidrole/Roids-Tweaker/wiki/Thermal-Expansion#extruder)
+- [Fisher](https://github.com/roidrole/Roids-Tweaker/wiki/Thermal-Expansion#fisher)
+- [Induction Smelter](https://github.com/roidrole/Roids-Tweaker/wiki/Thermal-Expansion#induction-smelter)
+- [Pulverizer](https://github.com/roidrole/Roids-Tweaker/wiki/Thermal-Expansion#pulverizer)
+- [Redstone Furnace](https://github.com/roidrole/Roids-Tweaker/wiki/Thermal-Expansion#redstone-furnace)
+- [Tapper](https://github.com/roidrole/Roids-Tweaker/wiki/Thermal-Expansion#tapper)
 
 ## Collector
 You can add and remove catalysts modifying area and experience collected

@@ -1,12 +1,10 @@
 ## Player Expansion
-**ZenGetter: baublesInventory**
 
-Returns an `IBaublesInventory`
+| Method           | Parameter            | Description                                                        |
+|------------------|----------------------|--------------------------------------------------------------------|
+| baublesInventory |                      | Returns an IBaublesInventory                                       |
+| isBaubleEquipped | bauble as IItemStack | Returns an int, which is the bauble's slot number. -1 if not found |
 
-**Method: isBaubleEquipped(IItemStack bauble)
-
-Returns an int, which is the slot number where the bauble is found.
-If the bauble is not found, returns -1.
 
 ## IBaublesInventory
 Import:

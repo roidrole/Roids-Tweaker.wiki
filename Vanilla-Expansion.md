@@ -1,11 +1,11 @@
 Adds missing features from crafttweaker itself. 
 
 List of expansions :
-- IEntityXP
-- IItemStack
-- IPlayer
-- IServer
-- IWorld
+- [IEntityXP](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#ientityxp-expansion)
+- [IItemStack](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iitemstack-expansion)
+- [IPlayer](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iplayer-expansion)
+- [IServer](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iserver-expansion)
+- [IWorld](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iworld-expansion)
 
 ## IEntityXP Expansion
 | Method | Parameters   |
