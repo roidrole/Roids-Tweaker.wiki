@@ -1,11 +1,11 @@
 Wraps F0R's API to make it accessible to CraftTweaker. Allows for modification of the world's ore data
 
 ### Components : 
-- IWorld Expansion
-- F0RWorld
-- ChunkData
-- FluidData
-- OreData
+- [IWorld Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Factory0-Resources#iworld-expansion)
+- [F0RWorld](https://github.com/roidrole/Roids-Tweaker/wiki/Factory0-Resources#f0world)
+- [ChunkData](https://github.com/roidrole/Roids-Tweaker/wiki/Factory0-Resources#chunkdata)
+- [FluidData](https://github.com/roidrole/Roids-Tweaker/wiki/Factory0-Resources#fluiddata)
+- [OreData](https://github.com/roidrole/Roids-Tweaker/wiki/Factory0-Resources#oredata)
 
 ## IWorld Expansion
 Used solely to get an F0RWorld. Only one method
@@ -28,12 +28,12 @@ Import :
 import mods.roidtweaker.f0resources.F0RWorld;
 ```
 
-| Method          | Parameters                     | Description                                               |
-|-----------------|--------------------------------|-----------------------------------------------------------|
-| getChunkData    | IChunkPos pos                  | Gets the ChunkData of a chunk                             |
-| setChunkData    | IChunkPos pos, IChunkData data | Sets the ChunkData of a chunk                             |
-| removeChunkData | @Optional IChunkPos pos        | Removes this ChunkData from the map or all if unspecified |
-| hasChunkData    | IChunkPos pos                  | Check if this world has data for this chunk               |
+| Method          | Parameters                                                                                 | Description                                               |
+|-----------------|--------------------------------------------------------------------------------------------|-----------------------------------------------------------|
+| getChunkData    | [IChunkPos](https://github.com/roidrole/Roids-Tweaker/wiki/IChunkPos) pos                  | Gets the ChunkData of a chunk                             |
+| setChunkData    | [IChunkPos](https://github.com/roidrole/Roids-Tweaker/wiki/IChunkPos) pos, IChunkData data | Sets the ChunkData of a chunk                             |
+| removeChunkData | @Optional [IChunkPos](https://github.com/roidrole/Roids-Tweaker/wiki/IChunkPos) pos        | Removes this ChunkData from the map or all if unspecified |
+| hasChunkData    | [IChunkPos](https://github.com/roidrole/Roids-Tweaker/wiki/IChunkPos) pos                  | Check if this world has data for this chunk               |
 
 
 ## ChunkData

@@ -14,9 +14,9 @@
 * Minecraft
   * [Advancements](https://github.com/roidrole/Roids-Tweaker/wiki/Advancements)
   * [Anvil](https://github.com/roidrole/Roids-Tweaker/wiki/Anvil)
+  * [Game Rules](https://github.com/roidrole/Roids-Tweaker/wiki/Gamerules)
   * [Vanilla Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion) 
   * [Villager Trades](https://github.com/roidrole/Roids-Tweaker/wiki/Villager)
-  * [Game Rules](https://github.com/roidrole/Roids-Tweaker/wiki/Gamerules)
 * [Nyx](https://github.com/roidrole/Roids-Tweaker/wiki/Nyx-Integration)
 * [ProjectE](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE-Integration)
 * [Scaling Health](https://github.com/roidrole/Roids-Tweaker/wiki/ScalingHealth-Integration)
@@ -30,6 +30,7 @@
 * [DateUtil](https://github.com/roidrole/Roids-Tweaker/wiki/DateUtil)
 * [Math](https://github.com/roidrole/Roids-Tweaker/wiki/Math)
 * [Preprocessors](https://github.com/roidrole/Roids-Tweaker/wiki/Preprocessors)
+* [IChunkPos](https://github.com/roidrole/Roids-Tweaker/wiki/IChunkPos)
 * [IRandom Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Random)
 * [Raw Logger](https://github.com/roidrole/Roids-Tweaker/wiki/RawLogger)
 * [Recipe Pattern](https://github.com/roidrole/Roids-Tweaker/wiki/RecipePattern)
