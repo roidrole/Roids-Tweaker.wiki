@@ -1,11 +1,10 @@
 The official IE CT support lacks a few features. This aims to fix this.
 
 Features : 
-- Arc Furnace
-- Garden Cloche
-- IWorld Expansion (Mineral Mix)
-- Metal Press
-- Slag Replacement
+- [Arc Furnace](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#arc-furnace)
+- [Garden Cloche](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#garden-cloche)
+- [Metal Press](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#metal-press-expansion)
+- [Slag Replacement](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#metal-slag-replacer)
 
 ## Arc Furnace
 
@@ -49,8 +48,12 @@ mods.immersiveengineering.MetalPress
 |--------------|-------------------------------------------------------------------------------|
 | addRecipeNBT | output as IItemStack, input as IIngredient, mold as IItemStack, energy as int |
 
-## SlagReplacer
+## Slag Replacer
 Allows easy replacement of slag in Blast Furnace and Arc Furnace recipes (all default IE recipes with slag)
+Import :
+```ZenScript
+mods.immersiveengineering.SlagReplacer
+```
 
 | Method  | Parameters                                                                        | Description                                                                                                                                                                             |
 |---------|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
