@@ -2,13 +2,19 @@ Wraps F0R's API to make it accessible to CraftTweaker. Allows for modification o
 
 ### Components : 
 - IWorld Expansion
-- IF0RWorld
-- IChunkData
-- IFluidData
-- IOreData
+- F0RWorld
+- ChunkData
+- FluidData
+- OreData
 
 ## IWorld Expansion
-Used solely to get an IF0RWorld. Only one method
+Used solely to get an F0RWorld. Only one method
+
+Import :
+```ZenScript
+import crafttweaker.world.IWorld;
+```
+
 
 ```ZenScript
 IWorldObj.getF0RWorld();
@@ -17,11 +23,77 @@ IWorldObj.getF0RWorld();
 ## IF0RWorld
 Used to get and set the F0R data in a world
 
-| Method                | Parameters                     | Description                                   |
-|-----------------------|--------------------------------|-----------------------------------------------|
-| getAllLoadedChunkData | [No Params]                    | Returns the entire Map<ChunkPos, IChunkData>  |
-| getLoadedChunkData    | IChunkPos pos                  | Gets the ChunkData of a chunk                 |
-| setLoadedChunkData    | IChunkPos pos, IChunkData data | If loaded, updates the ChunkData of a chunk   |
-| loadChunkData         | IChunkPos pos, IChunkData data | Unconditionally sets the ChunkData of a chunk |
-| unloadChunkData       | IChunkPos pos                  | Removes this ChunkData from the map           |
-| unloadAllChunkData    | [No Params]                    | Same, but for all chunks                      |
+Import : 
+```ZenScript
+import mods.roidtweaker.f0resources.F0RWorld;
+```
+
+| Method          | Parameters                     | Description                                               |
+|-----------------|--------------------------------|-----------------------------------------------------------|
+| getChunkData    | IChunkPos pos                  | Gets the ChunkData of a chunk                             |
+| setChunkData    | IChunkPos pos, IChunkData data | Sets the ChunkData of a chunk                             |
+| removeChunkData | @Optional IChunkPos pos        | Removes this ChunkData from the map or all if unspecified |
+| hasChunkData    | IChunkPos pos                  | Check if this world has data for this chunk               |
+
+
+## ChunkData
+Contains all ore and fluid entries of a given chunk.
+
+Import :
+```ZenScript
+import mods.roidtweaker.f0resources.ChunkData;
+```
+
+Static method to create an empty ChunkData (to assign to chunks with no data) : 
+```ZenScript
+ChunkData.create();
+```
+
+| Method       | Parameters           | Description                               |
+|--------------|----------------------|-------------------------------------------|
+| addData      | OreData or FluidData | Adds a vein to the chunk                  |
+| getDataOre   | int index            | Gets the vein at this index. For ores     |
+| getDataFluid | int index            | Gets the vein at this index. For fluids   |
+| removeData   | OreData or FluidData | Removes the specified vein from the chunk |
+
+## FluidData
+A vein containing fluids
+
+Import :
+```ZenScript
+import mods.roidtweaker.f0resources.FluidData;
+```
+
+You can create one via : 
+```ZenScript
+FluidData.create(fluid as ILiquidStack, amount as long);
+```
+
+| Method    | Parameters    | Description                                                          |
+|-----------|---------------|----------------------------------------------------------------------|
+| getStack  | int amount    | Gets the ILiquidStack this vein contains                             |
+| getAmount | [None]        | Gets the amount left in this vein                                    |
+| setAmount | long amount   | Sets the amount left in this vein                                    |
+| mine      | long quantity | Mines the specified quantity from this vein. Returns the mined stack |
+
+## OreData
+A vein containing ores (items, really)
+
+Import :
+```ZenScript
+import mods.roidtweaker.f0resources.OreData;
+```
+
+You can create one via :
+```ZenScript
+OreData.create(ore as IItemStack, amount as long);
+```
+
+| Method          | Parameters    | Description                                                          |
+|-----------------|---------------|----------------------------------------------------------------------|
+| getStack        | int amount    | Gets the IItemStack this vein contains                               |
+| getAmount       | [None]        | Gets the amount left in this vein                                    |
+| setAmount       | long amount   | Sets the amount left in this vein                                    |
+| mine            | long quantity | Mines the specified quantity from this vein. Returns the mined stack |
+| getRequiredTier | [None]        | Gets the required mining level to mine this vein                     |
+| setRequiredTier | int tier      | Sets the required mining level to mine this vein                     |
