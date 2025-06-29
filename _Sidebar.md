@@ -2,6 +2,7 @@
 ## Mods
 * [Baubles](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles-Integration)
 * [Blood Magic](https://github.com/roidrole/Roids-Tweaker/wiki/BloodMagic-Integration)
+* [Factory0-Resources](https://github.com/roidrole/Roids-Tweaker/wiki/Factory0-Resources)
 * Forge
   * [Energy Storage](https://github.com/roidrole/Roids-Tweaker/wiki/Energy-Storage)
   * [Config files](https://github.com/roidrole/Roids-Tweaker/wiki/Configuration)
