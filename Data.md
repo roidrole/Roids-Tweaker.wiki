@@ -15,8 +15,9 @@ import mods.ctintegration.data.DataUtil;
 
 ## IData expansion
 You can now call these methods on an IData object.
-Method | Desription
---- | ---
-static String toNBTString(IData data) |
-static String getRawString(IData data) |
-static String toJson(IData data) |
+
+| Method         | Return Type |
+|----------------|-------------|
+| toNBTString()  | string      |
+| getRawString() | string      |
+| toJson()       | string      |

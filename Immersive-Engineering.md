@@ -2,6 +2,7 @@ The official IE CT support lacks a few features. This aims to fix this.
 
 Features : 
 - [Arc Furnace](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#arc-furnace)
+- [Blueprint](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#blueprint)
 - [Garden Cloche](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#garden-cloche)
 - [Metal Press](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#metal-press-expansion)
 - [Slag Replacement](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#metal-slag-replacer)
@@ -10,7 +11,7 @@ Features :
 
 Import : 
 ```ZenScript
-mods.immersiveengineering.ArcFurnace
+import mods.immersiveengineering.ArcFurnace
 ```
 
 | Method                | Parameters                | Description                                                                                |
@@ -18,10 +19,20 @@ mods.immersiveengineering.ArcFurnace
 | addRecycling          | ingredient as IIngredient | Adds the ingredient to the recycling whitelist. IE will add its default recipes afterwards |
 | removeRecyclingOutput | IIngredient ingredient    | Prevents any recycling recipe which would have this output                                 |
 
+## Blueprint
+Import :
+```ZenScript
+import mods.immersiveengineering.Blueprint;
+```
+| Method                  | Parameters                              | Description                                                                                                              |
+|-------------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
+| getRegisteredBlueprints | [None]                                  | Returns a string[] containing all registered blueprint type at this time. Might or might not work for custom blueprints. |
+| addVillagerTrade        | category as string, price as IItemStack | Adds a blueprint for this category to the list that IE's villager can sell                                               |
+
 ## Garden Cloche
 Import :
 ```ZenScript
-mods.roidtweaker.immersiveengineering.GardenCloche
+import mods.roidtweaker.immersiveengineering.GardenCloche
 ```
 | Method                  | Parameters                                                                                                                    | Description                                                                                                                                            |
 |-------------------------|-------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -42,7 +53,7 @@ mods.roidtweaker.immersiveengineering.GardenCloche
 Allows NBT-sensitive recipes
 Import :
 ```ZenScript
-mods.immersiveengineering.MetalPress
+import mods.immersiveengineering.MetalPress
 ```
 | Method       | Parameters                                                                    |
 |--------------|-------------------------------------------------------------------------------|
@@ -52,7 +63,7 @@ mods.immersiveengineering.MetalPress
 Allows easy replacement of slag in Blast Furnace and Arc Furnace recipes (all default IE recipes with slag)
 Import :
 ```ZenScript
-mods.immersiveengineering.SlagReplacer
+import mods.immersiveengineering.SlagReplacer
 ```
 
 | Method  | Parameters                                                                        | Description                                                                                                                                                                             |

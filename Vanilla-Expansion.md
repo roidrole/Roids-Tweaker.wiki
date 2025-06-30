@@ -2,8 +2,10 @@ Adds missing features from crafttweaker itself.
 
 List of expansions :
 - [IEntityXP](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#ientityxp-expansion)
+- [IIngredient](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iingredient-expansion)
 - [IItemStack](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iitemstack-expansion)
 - [IPlayer](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iplayer-expansion)
+- [IRandom](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#irandom-expansion)
 - [IServer](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iserver-expansion)
 - [IWorld](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iworld-expansion)
 
@@ -12,12 +14,17 @@ List of expansions :
 |--------|--------------|
 | setXP  | value as int |
 
+## IIngredient Expansion
+| Method   | Description                                                                 |
+|----------|-----------------------------------------------------------------------------|
+| spread() | Returns an IIngredient[] of length this.count populated by this.setCount(1) |
+
 ## IItemStack Expansion
-| Methods                                               | Description                                                |
-|-------------------------------------------------------|------------------------------------------------------------|
-| IData asData(IItemStack itemStack) (Also a ZenCaster) | Serializes an ItemStack into its NBT form                  |
-| IItemStack fromData(IData data)                       | Deserialize from NBT                                       |
-| boolean isEnergyStorage(IItemStack itemStack)         | Returns true if the itemstack is capable of storing energy |
+| Methods              | Return Type | Description                                                  |
+|----------------------|-------------|--------------------------------------------------------------|
+| asData()             | IData       | Serializes an ItemStack into its NBT form (also a ZenCaster) |
+| fromData(IData data) | IItemStack  | Deserialize from NBT (Static method - ne need for an object) |
+| isEnergyStorage()    | boolean     | Returns true if the itemstack is capable of storing energy   |
 
 | ZenGetter | Return Type    | Description                                                                                                       |
 |-----------|----------------|-------------------------------------------------------------------------------------------------------------------|
@@ -36,6 +43,11 @@ You can call these methods on an IPlayer instance.
 | boolean isPlayerMP()                                                                                               | returns true if the IPlayer's internal object is an instance of EntityPlayerMP (server side player)                                                                                |
 | boolean isFake()                                                                                                   | returns true if the IPlayer's internal object is an instance of FakePlayer                                                                                                         |
 | IAdvancementProgress getAdvancementProgress(IAdvancement advancement)                                              | Get the progress of an advancement. Note that the player must be an instance of EntityPlayerMP or this will return null                                                            |
+
+## IRandom Expansion
+| Methods      | Description                                                                                                                                     |
+|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| nextGaussian | Returns a random double following a [Standard Normal Deviation](https://en.wikipedia.org/wiki/Normal_distribution#Standard_normal_distribution) |
 
 ## IServer Expansion
 | ZenGetter              | Return Type    | Description                                         |
