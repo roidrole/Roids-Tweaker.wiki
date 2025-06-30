@@ -34,9 +34,10 @@ Villager.professionAttributor = function(random as IRandom, allowedProfessions a
     return allowedProfessions[random.nextInt(allowedProfessions.length)] as string;
 };
 ```
+Note : allowedProfessions will always a IDataList containing strings. It would have been a string[] if I knew how to expose it to CT.
 
 # IVillagerCareer
-Represents a Villager Career. Is used to add trades. It is recommended to save this object to a value if adding multiple
+Represents a Villager Career. Is used to add and remove trades. It is recommended to save this object to a value if adding multiple
 
 Import :
 ```ZenScript

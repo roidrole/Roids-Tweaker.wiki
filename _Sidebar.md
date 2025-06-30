@@ -1,14 +1,14 @@
 # **Index**
 ## Mods
-* [Baubles](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles-Integration)
-* [Blood Magic](https://github.com/roidrole/Roids-Tweaker/wiki/BloodMagic-Integration)
+* [Baubles](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles)
+* [Blood Magic](https://github.com/roidrole/Roids-Tweaker/wiki/BloodMagic)
 * [Factory0-Resources](https://github.com/roidrole/Roids-Tweaker/wiki/Factory0-Resources)
 * Forge
   * [Energy Storage](https://github.com/roidrole/Roids-Tweaker/wiki/Energy-Storage)
   * [Config files](https://github.com/roidrole/Roids-Tweaker/wiki/Configuration)
   * [Registry Blacklist](https://github.com/roidrole/Roids-Tweaker/wiki/Registries)
-* [FTB Money](https://github.com/roidrole/Roids-Tweaker/wiki/FTBMoney-Integration)
-* [GameStages](https://github.com/roidrole/Roids-Tweaker/wiki/GameStages-Integration)
+* [FTB Money](https://github.com/roidrole/Roids-Tweaker/wiki/FTBMoney)
+* [GameStages](https://github.com/roidrole/Roids-Tweaker/wiki/GameStages)
 * [Immersive Engineering](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering)
 * [Mekanism](https://github.com/roidrole/Roids-Tweaker/wiki/Mekanism)
 * Minecraft
@@ -17,10 +17,11 @@
   * [Game Rules](https://github.com/roidrole/Roids-Tweaker/wiki/Gamerules)
   * [Villager Trades](https://github.com/roidrole/Roids-Tweaker/wiki/Villager)
 * [Nyx](https://github.com/roidrole/Roids-Tweaker/wiki/Nyx-Integration)
-* [ProjectE](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE-Integration)
-* [Scaling Health](https://github.com/roidrole/Roids-Tweaker/wiki/ScalingHealth-Integration)
-* [Serene Seasons](https://github.com/roidrole/Roids-Tweaker/wiki/SereneSeasons-Integration)
-* [Thaumcraft](https://github.com/roidrole/Roids-Tweaker/wiki/Thaumcraft-Integration)
+* [ProjectE](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE)
+* [Random Things](https://github.com/roidrole/Roids-Tweaker/wiki/Random-Things)
+* [Scaling Health](https://github.com/roidrole/Roids-Tweaker/wiki/ScalingHealth)
+* [Serene Seasons](https://github.com/roidrole/Roids-Tweaker/wiki/SereneSeasons)
+* [Thaumcraft](https://github.com/roidrole/Roids-Tweaker/wiki/Thaumcraft)
 * [Thermal Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Thermal-Expansion)
 
 ## ZenScript Expansions

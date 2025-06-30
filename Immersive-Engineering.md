@@ -24,10 +24,12 @@ Import :
 ```ZenScript
 import mods.immersiveengineering.Blueprint;
 ```
-| Method                  | Parameters                              | Description                                                                                                              |
-|-------------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-| getRegisteredBlueprints | [None]                                  | Returns a string[] containing all registered blueprint type at this time. Might or might not work for custom blueprints. |
-| addVillagerTrade        | category as string, price as IItemStack | Adds a blueprint for this category to the list that IE's villager can sell                                               |
+| Method                  | Parameters                              | Description                                                                |
+|-------------------------|-----------------------------------------|----------------------------------------------------------------------------|
+| getRegisteredBlueprints | [None]                                  | Returns a string[] containing all registered blueprint types.              |
+| addVillagerTrade        | category as string, price as IItemStack | Adds a blueprint for this category to the list that IE's villager can sell |
+
+I'll also mention here that the translationKey for blueprints is desc.immersiveengineering.info.blueprint.[Blueprint's Name]. It will fall back to the blueprint's unlocalized name
 
 ## Garden Cloche
 Import :
