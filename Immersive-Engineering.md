@@ -32,6 +32,8 @@ import mods.immersiveengineering.Blueprint;
 I'll also mention here that the translationKey for blueprints is desc.immersiveengineering.info.blueprint.[Blueprint's Name]. It will fall back to the blueprint's unlocalized name
 
 ## Garden Cloche
+In addition to the CT support, there is a command to print all crops or liquid fertilizers : ```/ct gardencloche [fluidFertilizers or crop]```
+
 Import :
 ```ZenScript
 import mods.roidtweaker.immersiveengineering.GardenCloche
