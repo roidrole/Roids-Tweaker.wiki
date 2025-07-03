@@ -9,10 +9,11 @@ import mods.roidtweaker.forge.config.Reader;
 ```
 ## Methods
 Only has a single method : 
-Method | Description | Return Type
---- | --- | ---
-getConfigFile(String path) | gets or creates a config file, starting from the instance folder. If you want to target a file in the config folder, you must prepent ```config/```. The file must end in .cfg | [IConfigFile](https://github.com/roidrole/Roids-Tweaker/wiki/Configuration#iconfigfile)
-getConfig(String path) | exactly the same, but a different name | [IConfigFile](https://github.com/roidrole/Roids-Tweaker/wiki/Configuration#iconfigfile)
+
+| Method                     | Description                                                                                                                                                                    | Return Type                                                                             |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
+| getConfigFile(String path) | gets or creates a config file, starting from the instance folder. If you want to target a file in the config folder, you must prepent ```config/```. The file must end in .cfg | [IConfigFile](https://github.com/roidrole/Roids-Tweaker/wiki/Configuration#iconfigfile) |
+| getConfig(String path)     | exactly the same, but a different name                                                                                                                                         | [IConfigFile](https://github.com/roidrole/Roids-Tweaker/wiki/Configuration#iconfigfile) |
 
 ## Example
 Gets the config file located in myPack/config/coolmod/type1.cfg

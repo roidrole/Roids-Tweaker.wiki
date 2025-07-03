@@ -64,16 +64,16 @@ You can call these methods on an IPlayer instance.
 | void broadcastMessage(ITextComponent message, @Optional boolean isSystem) | Sends a message to all players and print in server logs. If isSystem is true it's a system message, otherwise it's chat message |
 
 ## IWorld Expansion
-| Methods                  | Parameters                                                                                                                                         |
-|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| void setOrCreateGameRule | key as string, value as string                                                                                                                     |
-| IGameRule getGameRules   |                                                                                                                                                    |
-| void playSound           | soundResourceLocation as string, soundCategory as string, location as Position3f, volume as float, pitch as float, @Optional distanceDelay as bool |
-| boolean canSeeSky        | pos as IBlockPos                                                                                                                                   |
-| boolean canSnowAt        | pos as IBlockPos, lightCheck as bool                                                                                                               |
-| boolean canBlockFreeze   | pos as IBlockPos, noWaterAdj as bool                                                                                                               |
-| int getSkyLight          | pos as IBlockPos                                                                                                                                   |
-| int getBlockLight        | pos as IBlockPos                                                                                                                                   |
-| boolean setSpawnerEntity | pos as IBlockPos, entity as IEntityLivingBase                                                                                                      |
-| IEntityXp createEntityXp | value as int                                                                                                                                       |
-| void spawnEntityXp       | value as int, pos as IBlockPos                                                                                                                     |
+| Methods                                                                            | Parameters                                                                                                                                         |
+|------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| void setOrCreateGameRule                                                           | key as string, value as string                                                                                                                     |
+| [IGameRule](https://github.com/roidrole/Roids-Tweaker/wiki/Gamerules) getGameRules |                                                                                                                                                    |
+| void playSound                                                                     | soundResourceLocation as string, soundCategory as string, location as Position3f, volume as float, pitch as float, @Optional distanceDelay as bool |
+| boolean canSeeSky                                                                  | pos as IBlockPos                                                                                                                                   |
+| boolean canSnowAt                                                                  | pos as IBlockPos, lightCheck as bool                                                                                                               |
+| boolean canBlockFreeze                                                             | pos as IBlockPos, noWaterAdj as bool                                                                                                               |
+| int getSkyLight                                                                    | pos as IBlockPos                                                                                                                                   |
+| int getBlockLight                                                                  | pos as IBlockPos                                                                                                                                   |
+| boolean setSpawnerEntity                                                           | pos as IBlockPos, entity as IEntityLivingBase                                                                                                      |
+| IEntityXp createEntityXp                                                           | value as int                                                                                                                                       |
+| void spawnEntityXp                                                                 | value as int, pos as IBlockPos                                                                                                                     |

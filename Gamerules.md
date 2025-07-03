@@ -1,5 +1,7 @@
 Allows creation, modification, activation and deactivation of [gamerules](https://minecraft.wiki/w/Game_rule)
 
+Internally, GameRules are just a way of storing data in the world. We do not expand on this concept, merely exposing it to CraftTweaker.
+
 Import : 
 ```ZenScript
 import mods.ctutils.world.IGameRules;
@@ -11,7 +13,6 @@ This object contains information about all games rules.
 
 With it, you can do the following : 
 
-Internally, GameRules are just a way of storing data in the world. We do not expand on this concept, merely exposing it to CraftTweaker
 
 | Method              | Parameters                                     | Description                                                                   |
 |---------------------|------------------------------------------------|-------------------------------------------------------------------------------|
