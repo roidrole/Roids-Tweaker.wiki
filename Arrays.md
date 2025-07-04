@@ -14,12 +14,13 @@ Methods in this class support any type internally convertible to IData. This mea
 - byte
 - long
 - DataAnything
+- Anything you convert to IData
 
 ## Methods
-| Method      | Parameters                                 | Description                                                                                                     |
-|-------------|--------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| sort        | array as IData[]                           | Sorts this array in ascending order. This method is the only one not working with DataAnything (nor IItemStack) |
-| reverse     | array as IData[]                           | Reverses the order of this array.                                                                               |
-| merge       | array1 as IData[], array2 as IData[]       | Returns a new IData[] containing the elements of both array                                                     |
-| trim        | array as IData[], begin as int, end as int | Returns a new array whose elements start at the index specified at begin and end **before** the stop index      |
-| createArray | element as IData, amount as int            | Returns a new IData[] containing amount copies of element                                                       |
+| Method      | Parameters                                 | Description                                                                                                |
+|-------------|--------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| sort        | array as IData[]                           | Sorts this array in ascending order. This method is the only one not working with DataAnything             |
+| reverse     | array as IData[]                           | Reverses the order of this array.                                                                          |
+| merge       | array1 as IData[], array2 as IData[]       | Returns a new IData[] containing the elements of both array                                                |
+| trim        | array as IData[], begin as int, end as int | Returns a new array whose elements start at the index specified at begin and end **before** the stop index |
+| createArray | element as IData, amount as int            | Returns a new IData[] containing amount copies of element                                                  |
