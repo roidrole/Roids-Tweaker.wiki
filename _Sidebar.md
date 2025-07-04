@@ -4,8 +4,9 @@
 * [Blood Magic](https://github.com/roidrole/Roids-Tweaker/wiki/BloodMagic)
 * [Factory0-Resources](https://github.com/roidrole/Roids-Tweaker/wiki/Factory0-Resources)
 * Forge
-  * [Energy Storage](https://github.com/roidrole/Roids-Tweaker/wiki/Energy-Storage)
   * [Config files](https://github.com/roidrole/Roids-Tweaker/wiki/Configuration)
+  * [Energy Storage](https://github.com/roidrole/Roids-Tweaker/wiki/Energy-Storage)
+  * [Events](https://github.com/roidrole/Roids-Tweaker/wiki/Events)
   * [Registry Blacklist](https://github.com/roidrole/Roids-Tweaker/wiki/Registries)
 * [FTB Money](https://github.com/roidrole/Roids-Tweaker/wiki/FTBMoney)
 * [GameStages](https://github.com/roidrole/Roids-Tweaker/wiki/GameStages)
