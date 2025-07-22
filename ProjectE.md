@@ -1,3 +1,7 @@
+## Components :
+- [EMCManager](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE#emcmanager)
+- [FuelManager](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE#fuelmanager)
+
 # EMCManager
 Allows managing ProjectE's EMC values in CraftTweaker.
 This only works if you have ProjectE installed.
@@ -14,27 +18,30 @@ import mods.ctintegration.projecte.EMCManager;
 | static long getEMC(IItemStack item)                    | Gets the EMC value for an item. If you want to use this outside of events you will have to call mapEMC first.                                                                                                                                                                                                                                                                                                                      |
 | static long getEMCSellValue(IItemStack item)           | Gets the sell value for an item, depends on your ProjectE configuration. Also same as above, call mapEMC first.                                                                                                                                                                                                                                                                                                                    |
 | static boolean isEMCSet(IItemStack item)               | Returns if an item's EMC value has been set                                                                                                                                                                                                                                                                                                                                                                                        |
-| static void setEMC(IItemStack item, long value)        | Sets the EMC of an item. note: if you get the same item's EMC value after setting the value for it, you will still get the old value, unless you call mapEMC() again after setting the item's EMC and before getting it.                                                                                                                                                                                                           |
 | static void setEMC(IIngredient ingredient, long value) | Sets EMC for all items in an [IIngredient](https://docs.blamejared.com/1.12/en/Vanilla/Variable_Types/IIngredient/). Internally converts to an IItemStack list                                                                                                                                                                                                                                                                     |
 
 ### IItemStack expansion
 You can call these methods on an IItemStack instance.
 
-| Getter       | Return Type | Setter | Setter Parameters | Description |
-|--------------|-------------|--------|-------------------|-------------|
-| emc          | long        | emc    | long              |             |
-| emcSellValue | long        | -      | -                 |             |
+| Method          | Parameters     | Return Type |
+|-----------------|----------------|-------------|
+| getEMC          | [None]         | long        |
+| setEMC          | amount as long | void        |
+| getEMCSellValue | [None]         | long        |
+
+Note : the emc getters are lowercase
 
 ### IPlayer expansion
 You can call these methods on an IPlayer instance.
 
-| Getter      | Return Type | Setter      | Setter Parameters | Description                                 |
-|-------------|-------------|-------------|-------------------|---------------------------------------------|
-| personalEMC | long        | personalEMC | long              | Manipulate the player's personal EMC value. |
+| Method         | Parameters     | Return Type | Description                           |
+|----------------|----------------|-------------|---------------------------------------|
+| getPersonalEMC | [None]         | long        | Gets the player's personal EMC value. |
+| setPersonalEMC | amount as long | void        | Sets the player's personal EMC value. |
 
 
 # FuelManager
-Allows setting custom ProjectE fuels (items whose EMC recharge items and can be upgraded in an EMC collector
+Allows setting custom ProjectE fuels (items whose EMC recharge items and can be upgraded in an EMC collector)
 
 Importing class
 ``` ZenScript

@@ -24,12 +24,13 @@ Import :
 ```ZenScript
 import mods.immersiveengineering.Blueprint;
 ```
-| Method                  | Parameters                              | Description                                                                |
-|-------------------------|-----------------------------------------|----------------------------------------------------------------------------|
-| getRegisteredBlueprints | [None]                                  | Returns a string[] containing all registered blueprint types.              |
-| addVillagerTrade        | category as string, price as IItemStack | Adds a blueprint for this category to the list that IE's villager can sell |
+| Method                  | Parameters                              | Description                                                                                           |
+|-------------------------|-----------------------------------------|-------------------------------------------------------------------------------------------------------|
+| getRegisteredBlueprints | [None]                                  | Returns a string[] containing all registered blueprint types.                                         |
+| addBlueprint            | type as string                          | Adds a blueprint. addRecipe already does this if required, this method is for getRegisteredBlueprints |
+| addVillagerTrade        | category as string, price as IItemStack | Adds a blueprint for this category to the list that IE's villager can sell                            |
 
-I'll also mention here that the translationKey for blueprints is desc.immersiveengineering.info.blueprint.[Blueprint's Name]. It will fall back to the blueprint's unlocalized name
+I'll also mention here that the translationKey for blueprints is desc.immersiveengineering.info.blueprint.[Blueprint's Name]. It will fall back to the blueprint's raw type.
 
 ## Garden Cloche
 In addition to the CT support, there is a command to print all crops or liquid fertilizers : ```/ct gardencloche [fluidFertilizers or crop]```
@@ -44,8 +45,8 @@ import mods.roidtweaker.immersiveengineering.GardenCloche
 | addFertilizer           | fertilizer as IIngredient, multiplier as function(fertilizer as IIngredient, seed as IItemStack, soil as IItemStack) as float | IE will call this function when it needs the multiplier. its first parameter is always IItemStack or ILiquidStack                                      |
 | RemoveFertilizer        | fertilizer as IIngredient                                                                                                     | fertilizer must be convertible to List<IItemStack> or List<IFluidStack>. Loops through the list and removes all FertilizerHandlers matching this stack |
 | clearFertilizers        | @Optional Boolean restrictionReadWiki                                                                                         | if false, only fluids ; if true, only items ; if unspecified, both                                                                                     |
-| listAllFluidFertilizers |                                                                                                                               | Returns a List<String> containing fluidFertilizers. Kept for ZenCloche parity. Do not call this in your scripts.                                       |
-| listAllCrops            |                                                                                                                               | Returns a List<String> containing crops. Kept for ZenCloche parity. Do not call this in your scripts.                                                  |
+| listAllFluidFertilizers | [None]                                                                                                                        | Returns a List<String> containing fluidFertilizers. Kept for ZenCloche parity. Do not call this in your scripts.                                       |
+| listAllCrops            | [None]                                                                                                                        | Returns a List<String> containing crops. Kept for ZenCloche parity. Do not call this in your scripts.                                                  |
 | addPlantHandler         | type as string                                                                                                                | You can add a plant handler. Not sure why you would want to do that.                                                                                   |
 | addCrop                 | type as string, seed as IIngredient, drops as IItemStack[], @Optional soil as IIngredient, @Optional display as IBlock        | Default registered types are "crop", "stem" and "stacking", default soil is dirt, default display is crop                                              |
 | addCrop                 | type as string, seed as IIngredient, drops as IItemStack[], soil as IIngredient, display as IBlockState                       | Same, but you can specify the blockstate instead of having the block's default state                                                                   |
@@ -55,6 +56,7 @@ import mods.roidtweaker.immersiveengineering.GardenCloche
 
 ## Metal Press Expansion
 Allows NBT-sensitive recipes
+
 Import :
 ```ZenScript
 import mods.immersiveengineering.MetalPress
@@ -65,6 +67,7 @@ import mods.immersiveengineering.MetalPress
 
 ## Slag Replacer
 Allows easy replacement of slag in Blast Furnace and Arc Furnace recipes (all default IE recipes with slag)
+
 Import :
 ```ZenScript
 import mods.immersiveengineering.SlagReplacer

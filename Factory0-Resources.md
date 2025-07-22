@@ -19,6 +19,7 @@ import crafttweaker.world.IWorld;
 ```ZenScript
 IWorldObj.getF0RWorld();
 ```
+Note that the associated getter uses F0RWorld and not f0RWorld
 
 ## IF0RWorld
 Used to get and set the F0R data in a world

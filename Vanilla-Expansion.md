@@ -1,7 +1,6 @@
 Adds missing features from crafttweaker itself. 
 
 List of expansions :
-- [IEntityXP](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#ientityxp-expansion)
 - [IIngredient](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iingredient-expansion)
 - [IItemStack](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iitemstack-expansion)
 - [IPlayer](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iplayer-expansion)
@@ -9,26 +8,18 @@ List of expansions :
 - [IServer](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iserver-expansion)
 - [IWorld](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iworld-expansion)
 
-## IEntityXP Expansion
-| Method | Parameters   |
-|--------|--------------|
-| setXP  | value as int |
-
 ## IIngredient Expansion
 | Method   | Description                                                                 |
 |----------|-----------------------------------------------------------------------------|
 | spread() | Returns an IIngredient[] of length this.count populated by this.setCount(1) |
 
 ## IItemStack Expansion
-| Methods              | Return Type | Description                                                  |
-|----------------------|-------------|--------------------------------------------------------------|
-| asData()             | IData       | Serializes an ItemStack into its NBT form (also a ZenCaster) |
-| fromData(IData data) | IItemStack  | Deserialize from NBT (Static method - ne need for an object) |
-| isEnergyStorage()    | boolean     | Returns true if the itemstack is capable of storing energy   |
-
-| ZenGetter | Return Type    | Description                                                                                                       |
-|-----------|----------------|-------------------------------------------------------------------------------------------------------------------|
-| energy    | IEnergyStorage | Get an IEnergyStorage instance from the item stack. Will produce an error if the item is not an energy container. |
+| Methods              | Return Type    | Description                                                                                                       |
+|----------------------|----------------|-------------------------------------------------------------------------------------------------------------------|
+| asData()             | IData          | Serializes an ItemStack into its NBT form (also a ZenCaster)                                                      |
+| fromData(IData data) | IItemStack     | Deserialize from NBT (Static method - ne need for an object)                                                      |
+| isEnergyStorage()    | boolean        | Returns true if the itemstack is capable of storing energy                                                        |
+| getEnergy            | IEnergyStorage | Get an IEnergyStorage instance from the item stack. Will produce an error if the item is not an energy container. |
 
 ## IPlayer Expansion
 You can call these methods on an IPlayer instance.
@@ -50,18 +41,15 @@ You can call these methods on an IPlayer instance.
 | nextGaussian | Returns a random double following a [Standard Normal Deviation](https://en.wikipedia.org/wiki/Normal_distribution#Standard_normal_distribution) |
 
 ## IServer Expansion
-| ZenGetter              | Return Type    | Description                                         |
-|------------------------|----------------|-----------------------------------------------------|
-| players                | IPlayer[]      | A list of all players on the server                 |
-| playerCount            | int            |                                                     |
-| maxPlayers             | int            |                                                     |
-| getServerCommandSender | ICommandSender | Static method. Returns this server's command sender |
-
-| Methods                                                                   | Description                                                                                                                     |
-|---------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| IPlayer getPlayerByUUID(String uuid)                                      |                                                                                                                                 |
-| IPlayer getPlayerByUsername(String name)                                  |                                                                                                                                 |
-| void broadcastMessage(ITextComponent message, @Optional boolean isSystem) | Sends a message to all players and print in server logs. If isSystem is true it's a system message, otherwise it's chat message |
+| Method                                                                  | Return Type    | Description                                                                                                                     |
+|-------------------------------------------------------------------------|----------------|---------------------------------------------------------------------------------------------------------------------------------|
+| getPlayers                                                              | IPlayer[]      | A list of all players on the server                                                                                             |
+| getPlayerCount                                                          | int            |                                                                                                                                 |
+| getMaxPlayers                                                           | int            |                                                                                                                                 |
+| getServerCommandSender                                                  | ICommandSender | Static method. Returns this server's command sender                                                                             |
+| getPlayerByUUID(uuid as string)                                         | IPlayer        |
+| getPlayerByUsername(name as string)                                     | IPlayer        |
+| broadcastMessage(message as ITextComponent, @Optional isSystem as bool) | void           | Sends a message to all players and print in server logs. If isSystem is true it's a system message, otherwise it's chat message |
 
 ## IWorld Expansion
 | Methods                                                                            | Parameters                                                                                                                                         |

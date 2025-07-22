@@ -1,5 +1,11 @@
 Provides access to ScalingHealth's difficulty.
+
 ScalingHealth must be installed for this to work.
+
+Contents :
+- [DifficultyManager](https://github.com/roidrole/Roids-Tweaker/wiki/Scaling-Health#difficultymanager)
+- [IPlayer Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Scaling-Health#iplayer-expansion)
+- [IWorld Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Scaling-Health#iworld-expansion)
 
 Importing class
 ``` ZenScript
@@ -25,18 +31,22 @@ import mods.ctintegration.scalinghealth.DifficultyManager;
 ## IPlayer Expansion
 You can call these methods on an IPlayer instance.
 
-| Getter                 | Return Type | Setter                 | Setter Parameters | Description |
-|------------------------|-------------|------------------------|-------------------|-------------|
-| scalingHealthMaxHealth | double      | scalingHealthMaxHealth | double            |             |
-| scalingHealthMaxHealth | double      | scalingHealthMaxHealth | double            |             |
-| areaDifficulty         | double      | -                      | -                 |             |
-| lastTimePlayed         | double      | -                      | -                 |             |
+| Method                    | Parameters | Return Type |
+|---------------------------|------------|-------------|
+| getScalingHealthMaxHealth | [None]     | double      |
+| setScalingHealthMaxHealth | double     | void        |
+| getScalingHealthMaxHealth | [None]     | double      |
+| setScalingHealthMaxHealth | double     | void        |
+| getAreaDifficulty         | [None]     | double      |
+| getLastTimePlayed         | [None]     | double      |
 
 ## IWorld Expansion
 You can call these methods on an IWorld instance.
 
-| Getter          | Return Type | Setter          | Setter Parameters | Description |
-|-----------------|-------------|-----------------|-------------------|-------------|
-| worldDifficulty | double      | worldDifficulty | double            |             |
+| Method             | Parameters       | Return Type | Description               |
+|--------------------|------------------|-------------|---------------------------|
+| getWorldDifficulty | [None]           | double      | Gets the world difficulty |
+| setWorldDifficulty | value as double  | void        | Sets the world difficulty |
+| getAreaDifficulty  | pos as IBlockPos | double      | Gets the area difficulty  | 
 
 double IWorld#getAreaDifficultyAt(IBlockPos pos)

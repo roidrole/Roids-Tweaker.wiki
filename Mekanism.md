@@ -11,7 +11,9 @@ You can add infusion types and items adding them
 If you want to localize, the translationKey is the provided name.
 
 # Custom Gasses
-Two classes are to be used : 
+Two classes are to be used :
+- [Gas Factory](https://github.com/roidrole/Roids-Tweaker/wiki/Mekanism#gas-factory)
+- [GasRepresentation](https://github.com/roidrole/Roids-Tweaker/wiki/Mekanism#gas-representation)
 ## Gas Factory
 Allows to create a builder for a gas allowing more configuration
 
@@ -19,7 +21,9 @@ Import:
 ```ZenScript
 import mods.mekatweaker.GasFactory;
 ```
-This class has three method, which both return a GasRepresentation, acting like a builder
+This class has three method, which both return a GasRepresentation, acting like a builder from Contenttweaker.
+
+All three methods return a GasRepresentation ready for building, GasRepresentation methods are for extra customization
 
 | Method                                               | Description                                                                                             |
 |------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
@@ -32,7 +36,7 @@ Import :
 ```ZenScript
 import mods.mekatweaker.Gas;
 ```
-This class is used to hold the Gas you are creating before registering it. It has a number of properties you can edit before building it
+This class is used to hold the Gas you are creating before registering it. It has a number of properties you can edit before building it (they all have getters and setters)
 
 | Property       | Description                                                                                                                    |
 |----------------|--------------------------------------------------------------------------------------------------------------------------------|

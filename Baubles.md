@@ -1,9 +1,9 @@
 ## Player Expansion
 
-| Method           | Parameter            | Description                                                        |
-|------------------|----------------------|--------------------------------------------------------------------|
-| baublesInventory |                      | Returns an IBaublesInventory                                       |
-| isBaubleEquipped | bauble as IItemStack | Returns an int, which is the bauble's slot number. -1 if not found |
+| Method              | Parameter            | Description                                                        |
+|---------------------|----------------------|--------------------------------------------------------------------|
+| getBaublesInventory |                      | Returns an IBaublesInventory                                       |
+| isBaubleEquipped    | bauble as IItemStack | Returns an int, which is the bauble's slot number. -1 if not found |
 
 
 ## IBaublesInventory

@@ -19,7 +19,7 @@ import mods.roidtweaker.minecraft.villager.Villager;
 
 | Method           | Parameters                                                                     | Description                                                                                                                                                                     |
 |------------------|--------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| addProfession    | name as string, @Optional texture as string, @Optional zombieTexture as string | registers a new villager profession. Textures default to ```roidtweaker:textures/entity/villager/[name].png```                                                                  |
+| addProfession    | name as string, @Optional texture as string, @Optional zombieTexture as string | registers a new villager profession. The name should start with `crafttweaker:`. Textures default to ```roidtweaker:textures/entity/villager/[name].png```                      |
 | addCareer        | profession as string, name as string                                           | Adds a new career to a profession                                                                                                                                               |
 | addCareer        | profession as string, name as string[]                                         | Adds new careers to the specified profession. Recommended over calling the preceding function multiple times.                                                                   |
 | removeProfession | profession as string                                                           | Prevents any profession with this resource location from being registered.                                                                                                      |
@@ -35,6 +35,8 @@ Villager.professionAttributor = function(random as IRandom, allowedProfessions a
 };
 ```
 Note : allowedProfessions will always a IDataList containing strings. It would have been a string[] if I knew how to expose it to CT.
+
+Note 2 : You should set the profession name to have a crafttweaker modid to avoid "Potentially Dangerous alternative prefix" logging
 
 # IVillagerCareer
 Represents a Villager Career. Is used to add and remove trades. It is recommended to save this object to a value if adding multiple

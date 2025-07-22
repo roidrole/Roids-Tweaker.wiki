@@ -1,11 +1,13 @@
 Allows access to the current world season and season properties if SereneSeasons is installed.
 ## IWorld Expansion
-| ZenGetter   | Return Type  | Description                                                             |
-|-------------|--------------|-------------------------------------------------------------------------|
-| seasonState | ISeasonState | Returns an ISeasonState object. For how to use ISeasonState, see below. |
+| Method         | Return Type  | Description                                                             |
+|----------------|--------------|-------------------------------------------------------------------------|
+| getSeasonState | ISeasonState | Returns an ISeasonState object. For how to use ISeasonState, see below. |
 
 ## ISeasonState
 You can call these getters on an ISeasonState object which you can get from above.
+
+They all have associated methods - getZenGetter
 
 | ZenGetter          | Return Type | Description                                                                                                                                            |
 |--------------------|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|

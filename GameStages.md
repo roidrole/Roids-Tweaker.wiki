@@ -16,30 +16,10 @@ import mods.ctintegration.gamestages.[Event Type];
 | onGameStageRemoved(GameStageRemovedEvent) | Fires when a game stage is *Successfully* removed from a player, is NOT cancelable |
 | onGameStageCleared(GameStageClearedEvent) | Fires when a player's game stages are cleared                                      |
 
-## IGameStageEvent
-All above events, excluding GameStageClearedEvent (which implements IPlayerEvent), all implement IGameStageEvent allowing the following methods:
 
-| ZenGetter | Return Value | Description                              |
-|-----------|--------------|------------------------------------------|
-| gameStage | string       | The game stage name related to the event |
+All above events implement `IPlayerEvent`, allowing `getPlayer()`. They also, except for GameStageClearedEvent, implement `IGameStageEvent`, allowing the following
 
-Also IGameStageEvent extends IPlayerEvent which allows you to get the player instance.
+| Method       | Return Value | Description                                      |
+|--------------|--------------|--------------------------------------------------|
+| getGameStage | string       | The name of the game stage related to this event |
 
-## Examples
-```ZenScript
-events.onGameStageAdd(function(event as GameStageAddEvent) {
-   event.player.sendChat("Gamestage add! " + event.gameStage);
-});
-events.onGameStageAdded(function(event as GameStageAddedEvent) {
-   event.player.sendChat("Gamestage added! " + event.gameStage);
-});
-events.onGameStageRemove(function(event as GameStageRemoveEvent) {
-   event.player.sendChat("Gamestage remove! " + event.gameStage);
-});
-events.onGameStageRemoved(function(event as GameStageRemovedEvent) {
-   event.player.sendChat("Gamestage remove! " + event.gameStage);
-});
-events.onGameStageCleared(function(event as GameStageClearedEvent) {
-   event.player.sendChat("Gamestage Cleared! ");
-});
-```
