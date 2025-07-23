@@ -20,6 +20,6 @@ With it, you can do the following :
 | getString           | name as String                                 | Gets the value of a string GameRule                                   |
 | getInt              | name as String                                 | Gets the value of an int GameRule                                     |
 | hasRule             | name as String                                 | Checks if GameRule exists                                             |
-| getRules            | [No parameters]                                | Returns a list of all rule names                                      |
+| getRules            | [None]                                         | Returns a list of all rule names                                      |
 | addGameRule         | key as string, value as string, type as string | Adds a GameRule to this world                                         |
 | setOrCreateGameRule | key as string, value as string                 | If GameRule exists, set the value. Otherwise, create it with type any |
