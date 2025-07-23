@@ -36,7 +36,7 @@
 * [Recipe Pattern](https://github.com/roidrole/Roids-Tweaker/wiki/RecipePattern)
 * [Regex Matcher](https://github.com/roidrole/Roids-Tweaker/wiki/Regex-Matcher)
 * [Vanilla Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion)
-  * [IEntityXP](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#ientityxp-expansion)
+  * [IIngredient](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iingredient-expansion)
   * [IItemStack](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iitemstack-expansion)
   * [IPlayer](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iplayer-expansion)
   * [IRandom](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#irandom-expansion)
