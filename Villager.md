@@ -34,7 +34,7 @@ Villager.professionAttributor = function(random as IRandom, allowedProfessions a
     return allowedProfessions[random.nextInt(allowedProfessions.length)] as string;
 };
 ```
-Note : allowedProfessions will always a IDataList containing strings. It would have been a string[] if I knew how to expose it to CT.
+Note : allowedProfessions will always be a IDataList containing strings. It would have been a string[] if I knew how to expose it to CT.
 
 Note 2 : You should set the profession name to have a crafttweaker modid to avoid "Potentially Dangerous alternative prefix" logging
 
