@@ -11,12 +11,18 @@ Import:
 ```ZenScript
 import mods.ctintegration.baubles.IBaubleInventory;
 ```
-| Method                                                                          | Description                                                                                                                                                            |
-|---------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| boolean isItemValidForSlot(int slot, IItemStack item, IEntityLivingBase living) |                                                                                                                                                                        |
-| boolean isItemValid(int slot, IItemStack item)                                  |                                                                                                                                                                        |
-| int getSlotCount()                                                              | Baubles adds 7 bauble slots, but some other mods (like `Bring Me The Rings`) may add more slots, so always call this method if you are working with rings or trinkets. |
-| IItemStack getStackInSlot(int slot)                                             |                                                                                                                                                                        |
+| Method             | Parameters                                                             | Return Type | Description                                                                                                                                                            |
+|--------------------|------------------------------------------------------------------------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| isItemValidForSlot | slot as int, item as IItemStack, @Optional living as IEntityLivingBase | bool        |                                                                                                                                                                        |
+| isItemValid        | slot as int, item as IItemStack                                        | bool        |                                                                                                                                                                        |
+| getSlotCount       | [None]                                                                 | int         | Baubles adds 7 bauble slots, but some other mods (like `Bring Me The Rings`) may add more slots, so always call this method if you are working with rings or trinkets. |
+| getStackInSlot     | slot as int                                                            | IItemStack  |                                                                                                                                                                        |
+| setStackInSlot     | slot as int, item as IItemStack                                        | void        |                                                                                                                                                                        |
+| **Static Methods** | 
+| getBaubleType      | item as IItemStack                                                     | string      | returns the baubleType as a string. Same possibilities as below                                                                                                        |
+| getValidSlots      | type as string                                                         | int[]       | Returns the slots in which this bauble can go.                                                                                                                         |
+
+You can also iterate through a IBaublesInventory `for item in IBaubleInventory{doStuff(item);}`
 
 ## Creating a bauble item
 This allows you to create a bauble item.
@@ -37,29 +43,3 @@ BaubleItemRepresentation extends ItemRepresentation, so all methods that are ava
 | BaubleEventHandler.OnUnequipped onUnequipped   | function(IItemStack bauble, IEntityLivingBase wearer) | Called when the bauble is unequipped                                                                                    |
 | BaubleEventHandler.WillAutoSync willAutoSync   | function(IItemStack bauble, IEntityLivingBase wearer) |                                                                                                                         |
 | BaubleEventHandler.GetBaubleType getBaubleType | function(IItemStack bauble)                           | Note: this takes priority over the baubleType property, if this is set the baubleType will be ignored!                  |
-
-Example
-```ZenScript
-var baubleTest = VanillaFactory.createBaubleItem("test_bauble");
-baubleTest.rarity = "rare";
-baubleTest.onWornTick = function(bauble, wearer) {
-    if(wearer instanceof IPlayer) {
-        var player as IPlayer = wearer;
-        player.addExperience(1);
-    }
-};
-baubleTest.onUnequipped = function(bauble, wearer) {
-    if(wearer instanceof IPlayer) {
-        var player as IPlayer = wearer;
-        player.removeExperience(10);
-    }
-};
-baubleTest.onEquipped = function(bauble, wearer) {
-    if(wearer instanceof IPlayer) {
-        var player as IPlayer = wearer;
-        player.addExperience(10);
-    }
-};
-baubleTest.baubleType = "TRINKET";
-baubleTest.register();
-```

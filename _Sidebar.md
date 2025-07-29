@@ -29,6 +29,7 @@
 * [Data](https://github.com/roidrole/Roids-Tweaker/wiki/Data)
 * [Date](https://github.com/roidrole/Roids-Tweaker/wiki/Date)
 * [Math](https://github.com/roidrole/Roids-Tweaker/wiki/Math)
+* [Mutable String](https://github.com/roidrole/Roids-Tweaker/wiki/Mutable-String)
 * [Preprocessors](https://github.com/roidrole/Roids-Tweaker/wiki/Preprocessors)
 * [IChunkPos](https://github.com/roidrole/Roids-Tweaker/wiki/IChunkPos)
 * [Raw Logger](https://github.com/roidrole/Roids-Tweaker/wiki/RawLogger)
