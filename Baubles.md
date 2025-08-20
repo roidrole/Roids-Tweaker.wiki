@@ -5,7 +5,9 @@ File content :
 - [IBauble](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#ibauble)
 - [IBaubleInventory](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#ibaubleinventory)
 - [IBubbleInventory](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#ibubbleinventory)
-- [Bauble Item creation](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#bauble-item-creation)
+- [Bauble Item creation](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#bauble-item-creation) : 
+  - [Creating a custom item](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#creating-a-custom-item)
+  - [Turning an existing item into a bauble](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#turning-an-existing-item-into-a-bauble)
 
 ## IPlayer Expansion
 
@@ -22,10 +24,11 @@ import mods.ctintegration.baubles.IBauble;
 ```
 A class containing useful static methods.
 
-| Method        | Parameter          | Description                                                                                     |
-|---------------|--------------------|-------------------------------------------------------------------------------------------------|
-| getBaubleType | item as IItemStack | Returns a string representing the type of the item                                              |
-| getValidSlots | type as string     | Returns an int[] containing the valid slot indexes for this item. **Doesn't work with bubbles** |
+| Method        | Parameter          | Description                                                                                                                                 |
+|---------------|--------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| getBaubleType | item as IItemStack | Returns a string representing the type of the item                                                                                          |
+| getValidSlots | type as string     | Returns an int[] containing the valid slot indexes for this item. **Doesn't work with bubbles**                                             |
+| createBauble  | type as string     | See [Turning an existing item into a bauble](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#turning-an-existing-item-into-a-bauble) |
 
 
 ## IBaublesInventory
@@ -58,8 +61,9 @@ This class extends IBaublesInventory. All methods from IBaublesInventory are als
 
 
 ## Bauble Item Creation
-This allows you to create a bauble item.
+There are two ways to create a bauble item. The first one is creating a custom item and requires contenttweaker. The second one turns an existing item into a bauble and is only available with the bubbles fork.
 
+### Creating a custom item
 Requires ContentTweaker to be installed.
 
 To get a BaubleItemRepresentation, call `createBaubleItem(string unlocalizedName)` on VanillaFactory.
@@ -76,3 +80,27 @@ BaubleItemRepresentation extends ItemRepresentation, so all methods that are ava
 | BaubleEventHandler.OnUnequipped onUnequipped   | function(IItemStack bauble, IEntityLivingBase wearer) | Called when the bauble is unequipped                                                                                    |
 | BaubleEventHandler.WillAutoSync willAutoSync   | function(IItemStack bauble, IEntityLivingBase wearer) |                                                                                                                         |
 | BaubleEventHandler.GetBaubleType getBaubleType | function(IItemStack bauble)                           | Note: this takes priority over the baubleType property, if this is set the baubleType will be ignored!                  |
+
+### Turning an existing item into a bauble
+Requires using Bubbles!
+
+The main class used for this is InjectableBauble. Here is the import :
+```ZenScript
+mods.ctintegration.baubles.InjectableBauble;
+```
+
+You must first get an instance of InjectableBauble via `IBauble.createBauble(type as string, updateValue as int)`. Only vanilla bauble types are supported. 
+
+You can set the following properties : 
+
+| Method          | Parameters                                                                        | Description                                                                                                                                |
+|-----------------|-----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| setOnWornTick   | function(stack as IItemStack, entity as IEntityLivingBase) as void                | Called every tick this is worn. By default, if set to an Item, this will call onArmorTick. Otherwise, calls the ItemDefinition's onUpdate. |
+| setMainHand     | bool                                                                              | Sets whether the default onWornTick should consider that the item is in the main hand. Defaults to true.                                   |
+| setOnEquipped   | function(stack as IItemStack, entity as IEntityLivingBase) as void                |
+| setOnUnequipped | function(stack as IItemStack, entity as IEntityLivingBase) as void                |
+| setCanEquip     | function(stack as IItemStack, entity as IEntityLivingBase) as bool                |
+| setCanUnequip   | function(stack as IItemStack, entity as IEntityLivingBase) as bool                |
+| setWillAutoSync | function(stack as IItemStack, entity as IEntityLivingBase) as bool                | Whether the server should send NBT/damage changes to the client every 10 ticks                                                             |
+| setOnDeath      | function(slot as int, stack as IItemStack, entity as IEntityLivingBase) as string | Called when the wearer dies. Should return one of "DEFAULT", "ALWAYS_KEEP", "ALWAYS_DROP", "DESTROY", "CUSTOM"                             |
+| register        | item as IItemDefinition                                                           | Injects this InjectableBauble into the provided ItemDefinition (all ItemStacks will therefore be baubles)                                  |
