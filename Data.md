@@ -17,7 +17,7 @@ import mods.ctintegration.data.DataUtil;
 
 Performance tip : file operations can be pretty expensive, you should at least set the output to a value if using the same file multiple times. You should also avoid unnecessary read() and write() operation for data that didn't change.
 
-The reader can read pretty JSON data (including with comment), but the writer will always write on the same line. Both reader and writer supports nulls.
+The reader can read pretty JSON data (including with comment via json5), but the writer will always write on the same line. Both reader and writer supports nulls.
 ## IData expansion
 You can now call these methods on an IData object.
 
