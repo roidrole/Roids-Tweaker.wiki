@@ -1,5 +1,7 @@
 Allows blacklisting registry objects from being loaded.
 
+**Requires config:`mixin category.allowRemovingRegistries=true`**
+
 Basically taken from StellarCore, but adapted to work with ZenScript
 
 ## Import : 

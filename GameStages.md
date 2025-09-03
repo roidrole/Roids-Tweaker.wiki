@@ -1,6 +1,8 @@
 Allows listening to events related to Game Stages.
 
 ## IEventManager expansion
+**requires config:`eventcategory.allowGameStagesEvents=true`**
+
 You can call these methods with the ```events``` global keyword.
 
 All types are imported by 

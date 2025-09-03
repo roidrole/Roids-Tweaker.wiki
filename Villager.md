@@ -24,11 +24,11 @@ import mods.roidtweaker.minecraft.villager.Villager;
 | addCareer        | profession as string, name as string[]                                         | Adds new careers to the specified profession. Recommended over calling the preceding function multiple times.                                                                   |
 | removeProfession | profession as string                                                           | Prevents any profession with this resource location from being registered.                                                                                                      |
 | clearCareers     | profession as string                                                           | Removes all careers from a profession. Note : Minecraft reacts quite poorly to a profession having no careers. You should add at least one to compensate.                       |
-| removeCareer     | career as string                                                               | Prevents any career with this name from being registered.                                                                                                                       |
+| removeCareer     | career as string                                                               | Prevents any career with this name from being registered. Requires config:`mixin category.villager category.allowDisablingCareers=true`                                         |
 | getCareer        | profession as string, careerIndex as int                                       | returns an IVillagerCareer object corresponding to the given profession and career id. Index is relative to the state of the registry after all removals, but otherwise current |
 | getCareer        | profession as string, career as string                                         | Idem, but will try to find a profession whose name matches provided by looping through all.                                                                                     |
 
-You can also set the function attributing a profession to a villager using the following (example is the default) : 
+If config:`mixin category.villager category.allowCustomProfessionSetter=true`, you can also set the function attributing a profession to a villager using the following (example is the default) : 
 ```ZenScript
 Villager.professionAttributor = function(random as IRandom, allowedProfessions as IData) as string{
     return allowedProfessions[random.nextInt(allowedProfessions.length)] as string;
@@ -46,6 +46,8 @@ import mods.roidtweaker.minecraft.villager.IVillagerCareer;
 
 ## Adding trades
 All parameters using IIngredients will pick a random ItemStack from the item list when generating a trade 
+
+Supports meta wildcards if config:`mixin category.villager category.allowMetaWildcards=true`
 
 ### Basic
 ```ZenScript
