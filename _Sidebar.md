@@ -10,6 +10,7 @@
 * [FTB Money](https://github.com/roidrole/Roids-Tweaker/wiki/FTBMoney)
 * [GameStages](https://github.com/roidrole/Roids-Tweaker/wiki/GameStages)
 * [Immersive Engineering](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering)
+* [Immersive Petroleum](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Petroleum)
 * [Mekanism](https://github.com/roidrole/Roids-Tweaker/wiki/Mekanism)
 * Minecraft
   * [Advancements](https://github.com/roidrole/Roids-Tweaker/wiki/Advancements)
