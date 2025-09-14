@@ -3,8 +3,11 @@ The official IE CT support lacks a few features. This aims to fix this.
 Features : 
 - [Arc Furnace](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#arc-furnace)
 - [Blueprint](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#blueprint)
+- [Excavator Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#excavator-expansion)
 - [Garden Cloche](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#garden-cloche)
+- [IWorld Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#iworld-expansion)
 - [Metal Press](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#metal-press-expansion)
+- [Mineral Mix Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#mineral-mix-expansion)
 - [Slag Replacement](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#metal-slag-replacer)
 
 ## Arc Furnace
@@ -31,6 +34,15 @@ import mods.immersiveengineering.Blueprint;
 | addVillagerTrade        | category as string, price as IItemStack | Adds a blueprint for this category to the list that IE's villager can sell                            |
 
 I'll also mention here that the translationKey for blueprints is desc.immersiveengineering.info.blueprint.[Blueprint's Name]. It will fall back to the blueprint's raw type.
+
+## Excavator Expansion
+Import :
+```ZenScript
+import mods.immersiveengineering.Excavator;
+```
+| Method                | Parameters | Description                                                    |
+|-----------------------|------------|----------------------------------------------------------------|
+| getRegisteredMinerals | [None]     | Returns a List<MineralMix> containing all registered minerals. |
 
 ## Garden Cloche
 In addition to the CT support, there is a command to print all crops or liquid fertilizers : ```/ct gardencloche [fluidFertilizers or crop]```
@@ -60,6 +72,16 @@ import mods.roidtweaker.immersiveengineering.GardenClocheMultiplierFunction
 ```
 Is really just a function(fertilizer as IIngredient, seed as IItemStack, soil as IItemStack) as float. Exists solely so you can specify "as GardenClocheMultiplierFunction" because CT has trouble finding the type
 
+## IWorld Expansion
+Import :
+```ZenScript
+import crafttweaker.world.IWorld
+```
+| Method        | Parameters                          | Return Type              | Note                                                              |
+|---------------|-------------------------------------|--------------------------|-------------------------------------------------------------------|
+| getMineralMix | pos as IBlockPos                    | MineralMix               |
+| setMineralMix | pos as IBlockPos, mix as MineralMix | void                     |
+| getMineralMap | [None]                              | MineralMix[]\[IBlockPos] | For compat with MineralMixTweaker. Prefer using the above methods |
 
 ## Metal Press Expansion
 Allows NBT-sensitive recipes
@@ -71,6 +93,23 @@ import mods.immersiveengineering.MetalPress
 | Method       | Parameters                                                                    |
 |--------------|-------------------------------------------------------------------------------|
 | addRecipeNBT | output as IItemStack, input as IIngredient, mold as IItemStack, energy as int |
+
+## Mineral Mix Expansion
+Import :
+```ZenScript
+import mods.immersiveengineering.MineralMix
+```
+| Method                  | Parameters    | ReturnType                                           |
+|-------------------------|---------------|------------------------------------------------------|
+| toString                | [None]        | Returns the name of the MineralMix. Also a ZenCaster |
+| printRegisteredMinerals | [None]        | void                                                 |
+| setWeight               | weight as int | void                                                 |
+| setDimensionWhitelist   | list as int[] | void                                                 |
+| setDimensionBlacklist   | list as int[] | void                                                 |
+| getWeight               | [None]        | int                                                  |
+| getOres                 | [None]        | WeightedOreDictEntry[]                               |
+| getDimensionWhitelist   | [None]        | int[]                                                |
+| getDimensionBlacklist   | [None]        | int[]                                                |
 
 ## Slag Replacer
 Allows easy replacement of slag in Blast Furnace and Arc Furnace recipes (all default IE recipes with slag)
