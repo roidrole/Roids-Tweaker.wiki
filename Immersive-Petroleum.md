@@ -53,6 +53,6 @@ import mods.immersivepetroleum.Reservoir;
 
 These are static methods and return reservoirs which have no `capacity` and `current`. To add it to a chunk, you must add them manually (you might want to use `Math.getRandom()`). 
 
-They also might return `null`. Use `thisReservoir.isNull()` to know.
+They also might return `null`. Use `isNull(thisReservoir)` to know.
 
 Note that reservoirs from the config are registered in the mod's init, which might not happen before CraftTweaker's script loading. Use ZenUtils' custom entrypoints for best results.
