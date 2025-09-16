@@ -1,16 +1,14 @@
 ## Components :
 - [EMCManager](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE#emcmanager)
 - [FuelManager](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE#fuelmanager)
+- [IItemStack Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE#iitemstack-expansion)
+- [IPlayer Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE#iplayer-expansion)
 
-# EMCManager
-Allows managing ProjectE's EMC values in CraftTweaker.
-This only works if you have ProjectE installed.
-
-Importing class
+## EMCManager
+Import:
 ``` ZenScript
 import mods.ctintegration.projecte.EMCManager;
 ```
-## Methods
 | Method                                                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                        |
 |--------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | static void mapEMC()                                   | ProjectE normally maps emc values when the server starts, which is way later than when CraftTweaker registers it's recipes. If you want to get the EMC value outside of an event, you will have to call this method first to force ProjectE to map the EMC values. Otherwise, you will get 0 EMC for every item. Make sure not to use this for a lot of times because mapping EMC takes a long time, especially on large modpacks. |
@@ -20,7 +18,20 @@ import mods.ctintegration.projecte.EMCManager;
 | static boolean isEMCSet(IItemStack item)               | Returns if an item's EMC value has been set                                                                                                                                                                                                                                                                                                                                                                                        |
 | static void setEMC(IIngredient ingredient, long value) | Sets EMC for all items in an [IIngredient](https://docs.blamejared.com/1.12/en/Vanilla/Variable_Types/IIngredient/). Internally converts to an IItemStack list                                                                                                                                                                                                                                                                     |
 
-### IItemStack expansion
+## FuelManager
+Allows setting custom ProjectE fuels (items whose EMC recharge items and can be upgraded in an EMC collector)
+
+Import:
+``` ZenScript
+import mods.ctintegration.projecte.FuelManager;
+```
+| Method                                   | Description                                                                |
+|------------------------------------------|----------------------------------------------------------------------------|
+| static void addFuel(IItemStack item)     | Adds the IIngredient (must be an ItemStack) to ProjectE's fuel list        |
+| static void removeDefaults()             | Stops ProjectE form adding its default fuels (recommended over removeFuel) |
+| static void removeFuel(IItemStack item)  | Removes a fuel form ProjectE's fuel list                                   |
+
+## IItemStack Expansion
 You can call these methods on an IItemStack instance.
 
 | Method          | Parameters     | Return Type |
@@ -31,26 +42,10 @@ You can call these methods on an IItemStack instance.
 
 Note : the emc getters are lowercase
 
-### IPlayer expansion
+## IPlayer Expansion
 You can call these methods on an IPlayer instance.
 
 | Method         | Parameters     | Return Type | Description                           |
 |----------------|----------------|-------------|---------------------------------------|
 | getPersonalEMC | [None]         | long        | Gets the player's personal EMC value. |
 | setPersonalEMC | amount as long | void        | Sets the player's personal EMC value. |
-
-
-# FuelManager
-Allows setting custom ProjectE fuels (items whose EMC recharge items and can be upgraded in an EMC collector)
-
-Importing class
-``` ZenScript
-import mods.ctintegration.projecte.FuelManager;
-```
-
-## Methods
-| Method                                   | Description                                                                |
-|------------------------------------------|----------------------------------------------------------------------------|
-| static void addFuel(IItemStack item)     | Adds the IIngredient (must be an ItemStack) to ProjectE's fuel list        |
-| static void removeDefaults()             | Stops ProjectE form adding its default fuels (recommended over removeFuel) |
-| static void removeFuel(IItemStack item)  | Removes a fuel form ProjectE's fuel list                                   |

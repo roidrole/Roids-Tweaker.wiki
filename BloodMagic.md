@@ -1,16 +1,18 @@
 ## Soul Network
 Call the `soulNetwork` getter on an IPlayer to get an instance of it.
 
-| Method                                                                                  | Description |
-|-----------------------------------------------------------------------------------------|-------------|
-| public void add(int amount, int maximum)                                                |             |
-| public void add(ITextComponent description, int amount, int maximum)                    |             |
-| public void syphon(ITextComponent description, int amount, @Optional boolean skipEvent) |             |
-| public void hurtPlayer(IPlayer player, float syphon)                                    |             |
-| public IPlayer getCachedPlayer()                                                        |             |
-| public void clear()                                                                     |             |
+| Method          | Parameters                                                                 | Return Type |
+|-----------------|----------------------------------------------------------------------------|-------------|
+| add             | amount as int, maximum as int                                              | void        |
+| add             | description as ITextComponent, amount as int, maximum as int               | void        |
+| syphon          | description as ITextComponent, amount as int, @Optional skipEvent as boool | void        |
+| hurtPlayer      | player as IPlayer, syphon as float                                         | void        |
+| getCachedPlayer | [None]                                                                     | IPlayer     |
+| clear           | [None]                                                                     | void        |
 
-| Getter         | Getter Return Type | Setter         | Setter Parameters | Description      |
-|----------------|--------------------|----------------|-------------------|------------------|
-| orbTier        | int                | orbTier        | int               |                  |
-| currentEssence | int                | currentEssence | int               | Also known as LP |
+The following have both getters and setters :
+
+| Property       | Type | Description      |
+|----------------|------|------------------|
+| orbTier        | int  |                  |
+| currentEssence | int  | Also known as LP |

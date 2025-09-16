@@ -89,7 +89,7 @@ The main class used for this is InjectableBauble. Here is the import :
 mods.ctintegration.baubles.InjectableBauble;
 ```
 
-You must first get an instance of InjectableBauble via `IBauble.createBauble(type as string, updateValue as int)`. Only vanilla bauble types are supported. 
+You must first get an instance of InjectableBauble via `IBauble.createBauble(type as string)`. Only vanilla bauble types are supported. 
 
 You can set the following properties : 
 
