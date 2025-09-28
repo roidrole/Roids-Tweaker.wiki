@@ -28,14 +28,6 @@ import mods.roidtweaker.minecraft.villager.Villager;
 | getCareer        | profession as string, careerIndex as int                                       | returns an IVillagerCareer object corresponding to the given profession and career id. Index is relative to the state of the registry after all removals, but otherwise current |
 | getCareer        | profession as string, career as string                                         | Idem, but will try to find a profession whose name matches provided by looping through all.                                                                                     |
 
-If config:`mixin category.villager category.allowCustomProfessionSetter=true`, you can also set the function attributing a profession to a villager using the following (example is the default) : 
-```ZenScript
-Villager.professionAttributor = function(random as IRandom, allowedProfessions as IData) as string{
-    return allowedProfessions[random.nextInt(allowedProfessions.length)] as string;
-};
-```
-Note : allowedProfessions will always be a IDataList containing strings. It would have been a string[] if I knew how to expose it to CT.
-
 # IVillagerCareer
 Represents a Villager Career. Is used to add and remove trades. It is recommended to save this object to a value if adding multiple
 
