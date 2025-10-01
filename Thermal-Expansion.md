@@ -100,8 +100,6 @@ import mods.thermalexpansion.RedstoneFurnace;
 ## Tapper
 You can add and remove fertilizers, add/modify/remove recipes
 
-Do note that, internally, there is no TapperRecipe, only log:fluid and log:leaf maps. As such, there can't be multiple recipes with the same input, differing only in leaves. My addRecipes methods are merely abstraction. When modifying the log:output map, it overrides the output, where modifying the log:leaf map adds the mapping.
-
 Import:
 ```ZenScript
 import mods.thermalexpansion.Tapper;
@@ -114,3 +112,5 @@ import mods.thermalexpansion.Tapper;
 | removeRecipe     | log as IBlockState                                                | 
 | addFertilizer    | fertilizer as IItemStack, multiplier as int                       | 
 | removeFertilizer | fertilizer as IItemStack                                          | 
+
+Do note that, internally, there is no TapperRecipe, only log:fluid and log:leaf[] maps. As such, there can't be multiple recipes with the same input, differing only in leaves. My addRecipes methods are merely abstraction. When modifying the log:output map, it overrides the output, where modifying the log:leaf map adds the mapping.

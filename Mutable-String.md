@@ -26,6 +26,6 @@ Here is what can be done with a MutableString :
 | reverse      | [None]                     | MutableString | Reverses the order of the built string                                                            |
 | getLength    | [None]                     | int           | Returns the number of characters comprising the built string                                      |
 | indexOf      | character as string        | int           | Returns the position of the specified character. Note: "character" doesn't have to be of length 1 |
-| build        | [None]                     | string        | Returns the built string                                                                          |
+| build        | [None]                     | string        | Returns the built string. Also a ZenCaster                                                        |
 
 Don't forget to `MutableString.build()` before using as a string!

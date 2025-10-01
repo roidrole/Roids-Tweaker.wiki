@@ -21,6 +21,11 @@ List of expansions :
 | isEnergyStorage()    | boolean        | Returns true if the itemstack is capable of storing energy                                                        |
 | getEnergy            | IEnergyStorage | Get an IEnergyStorage instance from the item stack. Will produce an error if the item is not an energy container. |
 
+## IItemStack[] Expansion
+| Methods       | Return Type | Description                                              |
+|---------------|-------------|----------------------------------------------------------|
+| asIIngredient | IIngredient | Also a ZenCaster. Equivalent to calling .or() repeatedly |
+
 ## IPlayer Expansion
 You can call these methods on an IPlayer instance.
 

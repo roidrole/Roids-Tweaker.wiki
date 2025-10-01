@@ -25,7 +25,12 @@ val file as IConfig = Reader.getConfigFile("config/coolmod/type1.cfg");
 The file in which the config is stored. It targets an actual file
 
 ## Methods
-All methods get a value from the config file. Example follow
+All methods get a value from the config file. They all share the same parameters, with a few extra optional ones appended.
+
+Here are the base parameters :
+```ZenScript
+file.getString(category as string, name as string, @Optional defaultvalue as [Insert Return Type], @Optional comment as string)
+```
 
 | Method          | Return Type | Extra Optional Parameters                                       |
 |-----------------|-------------|-----------------------------------------------------------------|
@@ -39,10 +44,7 @@ All methods get a value from the config file. Example follow
 | getStringArray  | string[]    | isLengthFixed as bool, maxLength as int                         |
 | getIntArray     | int[]       | min as int, max as int, isLengthFixed as bool, maxLength as int |
  
-Here are the base parameters, to which the above Extra Optional Parameters are appended : 
-```ZenScript
-file.getString(category as string, name as string, @Optional defaultvalue as [Insert Return Type], @Optional comment as string)
-```
+
 Here is what they mean : 
 
 | Parameter     | Description                                                                                                                         |
