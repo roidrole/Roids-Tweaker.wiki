@@ -24,6 +24,11 @@ val file as IConfig = Reader.getConfigFile("config/coolmod/type1.cfg");
 # IConfigFile
 The file in which the config is stored. It targets an actual file
 
+importing class:
+```ZenScript
+mods.roidtweaker.forge.config.IConfigFile;
+```
+
 ## Methods
 All methods get a value from the config file. Example follow
 
