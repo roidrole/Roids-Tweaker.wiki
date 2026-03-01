@@ -26,7 +26,7 @@ The file in which the config is stored. It targets an actual file
 
 importing class:
 ```ZenScript
-mods.roidtweaker.forge.config.IConfigFile;
+import mods.roidtweaker.forge.config.IConfigFile;
 ```
 
 ## Methods
