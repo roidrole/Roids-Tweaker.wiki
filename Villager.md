@@ -7,7 +7,7 @@ First, if you don't know how Minecraft villagers work under the hood, we'll need
 - Level : Much like in 1.14+, villagers level up. There is a 1/1 chance that a trade causes a level up the first time it is used, and a 1/5 chances afterwards. The process of levelling up is how a villager unlocks new trades. There is no maximal level a villager could have. They start at level 1.
 - Trade : Trades belong to both a career and a level, and consist of a function(merchant, recipeList, random). The items in the trade have to be ItemStacks, but can be chosen randomly when the trade is added to a villager (that is what happens when you add a trade using an IIngredient)
 
-It is also necessary to mention that all methods in the Villager class should be called during #loader preinit or #loader contenttweaker to maximize compatibility. If pertinent to load them later, the mod will. Anything in IVillagerCareer should be called when the items are available (#loader crafttweaker)
+It is also necessary to mention that all methods in the Villager class (apart from getCareer) should be called during #loader preinit or #loader contenttweaker to maximize compatibility. If pertinent to load them later, the mod will. Anything in IVillagerCareer should be called when the items are available (#loader crafttweaker)
 
 # Villager :
 The core class of the package, used for registering villagers and getting professions and careers
