@@ -18,7 +18,7 @@ Only has a single method :
 ## Example
 Gets the config file located in myPack/config/coolmod/type1.cfg
 ```ZenScript
-val file as IConfig = Reader.getConfigFile("config/coolmod/type1.cfg");
+val file as IConfigFile = Reader.getConfigFile("config/coolmod/type1.cfg");
 ```
 
 # IConfigFile
