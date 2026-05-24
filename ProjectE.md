@@ -1,8 +1,8 @@
 ## Components :
-- [EMCManager](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE#emcmanager)
-- [FuelManager](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE#fuelmanager)
-- [IItemStack Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE#iitemstack-expansion)
-- [IPlayer Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE#iplayer-expansion)
+- [EMCManager](#emcmanager)
+- [FuelManager](#fuelmanager)
+- [IItemStack Expansion](#iitemstack-expansion)
+- [IPlayer Expansion](#iplayer-expansion)
 
 ## EMCManager
 Import:

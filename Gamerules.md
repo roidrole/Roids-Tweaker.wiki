@@ -9,7 +9,7 @@ Import :
 import mods.ctutils.world.IGameRules;
 ```
 
-You can get an IGameRule object from [IWorld](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iworld-expansion).getGameRules()
+You can get an IGameRule object from [IWorld](Vanilla-Expansion#iworld-expansion).getGameRules()
 
 This object contains information about all games rules.
 

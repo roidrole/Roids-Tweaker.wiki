@@ -1,13 +1,13 @@
 Allows modifying baubles. Extra methods are available if you use Bubbles
 
 File content :
-- [Player Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#iplayer-expansion)
-- [IBauble](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#ibauble)
-- [IBaubleInventory](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#ibaubleinventory)
-- [IBubbleInventory](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#ibubbleinventory)
-- [Bauble Item creation](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#bauble-item-creation) : 
-  - [Creating a custom item](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#creating-a-custom-item)
-  - [Turning an existing item into a bauble](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#turning-an-existing-item-into-a-bauble)
+- [Player Expansion](#iplayer-expansion)
+- [IBauble](#ibauble)
+- [IBaubleInventory](#ibaubleinventory)
+- [IBubbleInventory](#ibubbleinventory)
+- [Bauble Item creation](#bauble-item-creation) : 
+  - [Creating a custom item](#creating-a-custom-item)
+  - [Turning an existing item into a bauble](#turning-an-existing-item-into-a-bauble)
 
 ## IPlayer Expansion
 
@@ -24,14 +24,14 @@ import mods.ctintegration.baubles.IBauble;
 ```
 A class containing useful static methods.
 
-| Method        | Parameter          | Description                                                                                                                                 |
-|---------------|--------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| getBaubleType | item as IItemStack | Returns a string representing the type of the item                                                                                          |
-| getValidSlots | type as string     | Returns an int[] containing the valid slot indexes for this item. **Doesn't work with bubbles**                                             |
-| createBauble  | type as string     | See [Turning an existing item into a bauble](https://github.com/roidrole/Roids-Tweaker/wiki/Baubles#turning-an-existing-item-into-a-bauble) |
+| Method        | Parameter          | Description                                                                                     |
+|---------------|--------------------|-------------------------------------------------------------------------------------------------|
+| getBaubleType | item as IItemStack | Returns a string representing the type of the item                                              |
+| getValidSlots | type as string     | Returns an int[] containing the valid slot indexes for this item. **Doesn't work with bubbles** |
+| createBauble  | type as string     | See [Turning an existing item into a bauble](#turning-an-existing-item-into-a-bauble)           |
 
 
-## IBaublesInventory
+## IBaubleInventory
 Import:
 ```ZenScript
 import mods.ctintegration.baubles.IBaubleInventory;

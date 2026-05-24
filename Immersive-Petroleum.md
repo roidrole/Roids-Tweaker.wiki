@@ -3,9 +3,9 @@ Adds ways for CT to interact with reservoirs more directly.
 Essentially a MineralMixTweaker for Immersive Petroleum
 
 Features :
-- [IWorld Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Petroleum#iworld-expansion)
-- [IReservoir](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Petroleum#ireservoir)
-- [Reservoir Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Petroleum#reservoir-expansion)
+- [IWorld Expansion](#iworld-expansion)
+- [IReservoir](#ireservoir)
+- [Reservoir Expansion](#reservoir-expansion)
 
 ## IWorld Expansion
 Import :

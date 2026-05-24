@@ -12,8 +12,8 @@ If you want to localize, the translationKey is the provided name.
 
 # Custom Gasses
 Two classes are to be used :
-- [Gas Factory](https://github.com/roidrole/Roids-Tweaker/wiki/Mekanism#gas-factory)
-- [GasRepresentation](https://github.com/roidrole/Roids-Tweaker/wiki/Mekanism#gas-representation)
+- [Gas Factory](#gas-factory)
+- [GasRepresentation](#gasrepresentation)
 ## Gas Factory
 Allows to create a builder for a gas allowing more configuration
 

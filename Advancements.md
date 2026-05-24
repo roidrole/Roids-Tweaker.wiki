@@ -1,9 +1,9 @@
 Allows manipulation of advancements (vanilla and modded).
 
 This file contains : 
-- [Advancement Helper](https://github.com/roidrole/Roids-Tweaker/wiki/Advancements#advancementhelper)
-- [Advancement](https://github.com/roidrole/Roids-Tweaker/wiki/Advancements#iadvancement)
-- [IAdvancementProgress](https://github.com/roidrole/Roids-Tweaker/wiki/Advancements#iadvancementprogress)
+- [Advancement Helper](#advancementhelper)
+- [Advancement](#iadvancement)
+- [IAdvancementProgress](#iadvancementprogress)
 
 ## AdvancementHelper
 This is needed to get advancements by ID.
@@ -41,7 +41,7 @@ import mods.ctintegration.advancement.IAdvancement;
 ## IAdvancementProgress
 Indicates the progress of an advancement.
 
-You can get it from an [IPlayer](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iplayer-expansion)
+You can get it from an [IPlayer](Vanilla-Expansion#iplayer-expansion)
 
 Import:
 ```ZenScript

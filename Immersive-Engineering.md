@@ -1,14 +1,14 @@
 The official IE CT support lacks a few features. This aims to fix this.
 
 Features : 
-- [Arc Furnace](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#arc-furnace)
-- [Blueprint](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#blueprint)
-- [Excavator Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#excavator-expansion)
-- [Garden Cloche](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#garden-cloche)
-- [IWorld Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#iworld-expansion)
-- [Metal Press](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#metal-press-expansion)
-- [Mineral Mix Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#mineral-mix-expansion)
-- [Slag Replacement](https://github.com/roidrole/Roids-Tweaker/wiki/Immersive-Engineering#metal-slag-replacer)
+- [Arc Furnace](#arc-furnace)
+- [Blueprint](#blueprint)
+- [Excavator Expansion](#excavator-expansion)
+- [Garden Cloche](#garden-cloche)
+- [IWorld Expansion](#iworld-expansion)
+- [Metal Press](#metal-press-expansion)
+- [Mineral Mix Expansion](#mineral-mix-expansion)
+- [Slag Replacement](#slag-replacer)
 
 ## Arc Furnace
 

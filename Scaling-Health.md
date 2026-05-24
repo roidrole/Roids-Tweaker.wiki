@@ -3,9 +3,12 @@ Provides access to ScalingHealth's difficulty.
 ScalingHealth must be installed for this to work.
 
 Contents :
-- [DifficultyManager](https://github.com/roidrole/Roids-Tweaker/wiki/Scaling-Health#difficultymanager)
-- [IPlayer Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Scaling-Health#iplayer-expansion)
-- [IWorld Expansion](https://github.com/roidrole/Roids-Tweaker/wiki/Scaling-Health#iworld-expansion)
+- [DifficultyManager](#difficultymanager)
+- [IPlayer Expansion](#iplayer-expansion)
+- [IWorld Expansion](#iworld-expansion)
+
+
+## DifficultyManager
 
 Importing class
 ``` ZenScript

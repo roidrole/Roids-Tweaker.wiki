@@ -1,12 +1,12 @@
 Adds missing features from crafttweaker itself. 
 
 List of expansions :
-- [IIngredient](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iingredient-expansion)
-- [IItemStack](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iitemstack-expansion)
-- [IPlayer](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iplayer-expansion)
-- [IRandom](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#irandom-expansion)
-- [IServer](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iserver-expansion)
-- [IWorld](https://github.com/roidrole/Roids-Tweaker/wiki/Vanilla-Expansion#iworld-expansion)
+- [IIngredient](#iingredient-expansion)
+- [IItemStack](#iitemstack-expansion)
+- [IPlayer](#iplayer-expansion)
+- [IRandom](#irandom-expansion)
+- [IServer](#iserver-expansion)
+- [IWorld](#iworld-expansion)
 
 ## IIngredient Expansion
 | Method   | Description                                                                 |
@@ -38,7 +38,7 @@ You can call these methods on an IPlayer instance.
 | sendPlaySoundPacket    | sound as string, category as string, pos as Position3f, volume as float, pitch as float              | void                                                                                                     | Makes the player play a sound on their client                                                                                                                                      |
 | isPlayerMP             | [None]                                                                                               | bool                                                                                                     | returns true if the IPlayer's internal object is an instance of EntityPlayerMP (server side player)                                                                                |
 | isFake                 | [None]                                                                                               | bool                                                                                                     | returns true if the IPlayer's internal object is an instance of FakePlayer                                                                                                         |
-| getAdvancementProgress | [IAdvancement](https://github.com/roidrole/Roids-Tweaker/wiki/Advancements#iadvancement) advancement | [IAdvancementProgress](https://github.com/roidrole/Roids-Tweaker/wiki/Advancements#iadvancementprogress) | Get the progress of an advancement. Note that the player must be an instance of EntityPlayerMP or this will return null                                                            |
+| getAdvancementProgress | [IAdvancement](Advancements#iadvancementprogress) | Get the progress of an advancement. Note that the player must be an instance of EntityPlayerMP or this will return null                                                            |
 
 ## IRandom Expansion
 | Methods      | Description                                                                                                                                     |
@@ -60,7 +60,7 @@ You can call these methods on an IPlayer instance.
 | Methods                  | Parameters                                                                                                                                         | Return Type                                                           |
 |--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
 | setOrCreateGameRule      | key as string, value as string                                                                                                                     | void                                                                  |
-| getGameRules             |                                                                                                                                                    | [IGameRule](https://github.com/roidrole/Roids-Tweaker/wiki/Gamerules) |
+| getGameRules             |                                                                                                                                                    | [IGameRule](Gamerules) |
 | playSound                | soundResourceLocation as string, soundCategory as string, location as Position3f, volume as float, pitch as float, @Optional distanceDelay as bool | void                                                                  |
 | canSeeSky                | pos as IBlockPos                                                                                                                                   | bool                                                                  |
 | canSnowAt                | pos as IBlockPos, lightCheck as bool                                                                                                               | bool                                                                  |
