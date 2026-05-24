@@ -18,11 +18,16 @@ Only has a single method :
 ## Example
 Gets the config file located in myPack/config/coolmod/type1.cfg
 ```ZenScript
-val file as IConfig = Reader.getConfigFile("config/coolmod/type1.cfg");
+val file as IConfigFile = Reader.getConfigFile("config/coolmod/type1.cfg");
 ```
 
 # IConfigFile
 The file in which the config is stored. It targets an actual file
+
+importing class:
+```ZenScript
+import mods.roidtweaker.forge.config.IConfigFile;
+```
 
 ## Methods
 All methods get a value from the config file. They all share the same parameters, with a few extra optional ones appended.

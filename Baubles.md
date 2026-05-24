@@ -56,7 +56,7 @@ This class extends IBaublesInventory. All methods from IBaublesInventory are als
 |------------------|-------------------------------|-------------|------------------------------------------------|
 | growBaubleSlot   | type as string, amount as int | void        | Adds amount slots to the specified type        |
 | shrinkBaubleSlot | type as string, amount as int | void        | Removes amount slots to the specified type     |
-| setBaubleSlot    | type as string, amount as int | void        | Sets the amount of slot of this typw to amount |
+| setBaubleSlot    | type as string, amount as int | void        | Sets the amount of slot of this type to amount |
 | resetBaubleSlots | [None]                        | void        | Resets all bauble slots                        |
 
 

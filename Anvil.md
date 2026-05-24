@@ -4,7 +4,7 @@ Allows modification of anvil recipes
 
 Import : 
 ```ZenScript
-import mods.roidtweaker.Anvil;
+import mods.roidtweaker.minecraft.Anvil;
 ```
 
 **Requires config:`event category.allowAnvilRecipes=true`**
