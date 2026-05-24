@@ -1,12 +1,19 @@
 Adds missing features from crafttweaker itself. 
 
 List of expansions :
+- [IEntity](#ientity-expansion)
 - [IIngredient](#iingredient-expansion)
 - [IItemStack](#iitemstack-expansion)
 - [IPlayer](#iplayer-expansion)
 - [IRandom](#irandom-expansion)
 - [IServer](#iserver-expansion)
 - [IWorld](#iworld-expansion)
+
+
+## IEntity Expansion
+| Method                                     | Description                                      |
+|--------------------------------------------|--------------------------------------------------|
+| hasDefinition(IEntityDefintion definition) | Returns whether this IEntity has this definition |
 
 ## IIngredient Expansion
 | Method   | Description                                                                 |
