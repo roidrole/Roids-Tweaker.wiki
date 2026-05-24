@@ -43,6 +43,7 @@ import mods.immersiveengineering.Excavator;
 | Method                | Parameters | Description                                                      |
 |-----------------------|------------|------------------------------------------------------------------|
 | getRegisteredMinerals | [None]     | Returns a List\<MineralMix\> containing all registered minerals. |
+| removeAllMinerals     | [None]     | Removes all registered Minerals                                  |
 
 ## Garden Cloche
 In addition to the CT support, there is a command to print all crops or liquid fertilizers : ```/ct gardencloche [fluidFertilizers or crop]```
