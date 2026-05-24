@@ -17,6 +17,7 @@
   * [Anvil](https://github.com/roidrole/Roids-Tweaker/wiki/Anvil)
   * [Game Rules](https://github.com/roidrole/Roids-Tweaker/wiki/Gamerules)
   * [Villager Trades](https://github.com/roidrole/Roids-Tweaker/wiki/Villager)
+* [Mysty World](Misty-World.md)
 * [Nyx](https://github.com/roidrole/Roids-Tweaker/wiki/Nyx-Integration)
 * [ProjectE](https://github.com/roidrole/Roids-Tweaker/wiki/ProjectE)
 * [Random Things](https://github.com/roidrole/Roids-Tweaker/wiki/Random-Things)
