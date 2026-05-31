@@ -17,6 +17,7 @@
   * [Anvil](Anvil)
   * [Game Rules](Gamerules)
   * [Villager Trades](Villager)
+* [Mysty World](Misty-World.md)
 * [Nyx](Nyx-Integration)
 * [ProjectE](ProjectE)
 * [Random Things](Random-Things)

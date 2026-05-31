@@ -3,8 +3,13 @@ The official IE CT support lacks a few features. This aims to fix this.
 Features : 
 - [Arc Furnace](#arc-furnace)
 - [Blueprint](#blueprint)
+- [Bullet Builder](#bulletbuilder)
 - [Excavator Expansion](#excavator-expansion)
 - [Garden Cloche](#garden-cloche)
+- [IChemBlockEffect](#ichemblockeffect)
+- [IChemEntityEffect](#ichementityeffect)
+- [IRailgunImpact](#irailgunimpact)
+- [IEGuns](#ieguns)
 - [IWorld Expansion](#iworld-expansion)
 - [Metal Press](#metal-press-expansion)
 - [Mineral Mix Expansion](#mineral-mix-expansion)
@@ -14,7 +19,7 @@ Features :
 
 Import : 
 ```ZenScript
-import mods.immersiveengineering.ArcFurnace
+import mods.immersiveengineering.ArcFurnace;
 ```
 
 | Method                | Parameters                | Description                                                                                |
@@ -35,6 +40,45 @@ import mods.immersiveengineering.Blueprint;
 
 I'll also mention here that the translationKey for blueprints is desc.immersiveengineering.info.blueprint.[Blueprint's Name]. It will fall back to the blueprint's raw type.
 
+
+## BulletBuilder
+Import :
+```ZenScript
+import mods.roidtweaker.immersiveengineering.BulletBuilder;
+```
+Used to build a bullet to use with the revolver and, optionally, the turret.
+
+All methods in this class should be called during `#loader preinit` or `#loader contenttweaker`.
+
+You can get a new builder by calling:
+```ZenScript
+BulletBuilder.get(name as string);
+```
+This returns a new BulletBuilder. You can set the following parameters (they are only available with the functions below, no `.prop = value`)
+
+The only mandatory property to set is the textures, with `setTextures`.
+
+| Method             | Parameters Type                                                                                                                            | Description                                               |
+|--------------------|--------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
+| setTextures        | string[]                                                                                                                                   |
+| setCasing          | IItemStack                                                                                                                                 | The stack that will be returned after shooting the bullet |
+| setTickLimit       | int                                                                                                                                        | Time in ticks before the bullet disapears                 |
+| setMovementDecay   | float                                                                                                                                      | Should be between 0 and 1                                 |
+| setGravity         | float                                                                                                                                      | Should be between 0 and 1                                 |
+| setBulletAmount    | int                                                                                                                                        | The amount of bullets fired at once, like the buckshot    |
+| setValidForTurret  | bool                                                                                                                                       |
+| setProperCartridge | bool                                                                                                                                       |
+| setColor           | layer as int, color as int                                                                                                                 |
+| setColorNBT        | layer as int, tag as string                                                                                                                |
+| impactEntity       | function(world as IWorld, target as IEntity, shooter as IEntityLivingBase, bullet as IEntity, headshot as bool) as void                    | A function called on entity impact                        |
+| impactBlock        | function(world as IWorld, pos as IBlockPos, sidehit as IFacing, shooter as IEntityLivingBase, bullet as IEntity, headshot as bool) as void | A function called on block impact                         |
+| onFired            | function(shooter as IPlayer, cartridge as IItemStack, projectile as IEntity, charged as bool) as void                                      | A function called when firing the gun                     |
+
+Once you are done setting your parameters, don't forget to call
+```ZenScript
+myBulletBuilder.build();
+```
+
 ## Excavator Expansion
 Import :
 ```ZenScript
@@ -50,7 +94,7 @@ In addition to the CT support, there is a command to print all crops or liquid f
 
 Import :
 ```ZenScript
-import mods.roidtweaker.immersiveengineering.GardenCloche
+import mods.roidtweaker.immersiveengineering.GardenCloche;
 ```
 | Method                  | Parameters                                                                                                             | Description                                                                                                                                            |
 |-------------------------|------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -69,14 +113,62 @@ import mods.roidtweaker.immersiveengineering.GardenCloche
 ## GardenClocheMultiplierFunction
 Import :
 ```ZenScript
-import mods.roidtweaker.immersiveengineering.GardenClocheMultiplierFunction
+import mods.roidtweaker.immersiveengineering.GardenClocheMultiplierFunction;
 ```
-Is really just a function(fertilizer as IIngredient, seed as IItemStack, soil as IItemStack) as float. Exists solely so you can specify "as GardenClocheMultiplierFunction" because CT has trouble finding the type
+Is really just a `function(fertilizer as IIngredient, seed as IItemStack, soil as IItemStack) as float`. <br>
+Exists solely so you can specify "as GardenClocheMultiplierFunction" because CT has trouble finding the type
+
+## IChemBlockEffect
+Import :
+```ZenScript
+import mods.roidtweaker.immersiveengineering.IChemBlockEffect;
+```
+For use with [IEGuns](#ieguns). 
+
+Really just a wrapper for a `function(world as IWorld, pos as IBlockPos, facing as IFacing, entityPlayer as IPlayer, itemStack as IItemStack, fluid as ILiquidStack) as void`. <br>
+Exists solely so you can specify "as IChemBlockEffect" because CT has trouble finding the type
+
+## IChemEntityEffect
+Import :
+```ZenScript
+import mods.roidtweaker.immersiveengineering.IChemEntityEffect;
+```
+For use with [IEGuns](#ieguns).
+
+Really just a wrapper for a `function(target as IEntityLivingBase, shooter as IPlayer, thrower as IItemStack, fluid as ILiquidStack) as void`. <br>
+Exists solely so you can specify "as IChemEntityEffect" because CT has trouble finding the type
+
+
+## IEGuns
+Import :
+```ZenScript
+import mods.roidtweaker.immersiveengineering.IEGuns;
+```
+Allows adding ammunition to the Chemical thrower and to the Railgun with configurable damage and effect. You can also override default behavior
+
+| Method                  | Parameters                                                                                                                                                       |
+|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| addChemthrowerEffect    | ILiquidStack liquid, boolean isGas, boolean isFlammable, String source, float damage                                                                             |
+| addChemthrowerEffect    | ILiquidStack liquid, boolean isGas, boolean isFlammable, String source, float damage, IPotionEffect[] effects                                                    |
+| addChemthrowerEffect    | ILiquidStack liquid, boolean isGas, boolean isFlammable, [IChemEntityEffect](#ichementityeffect) entityEffect, [IChemBlockEffect](#ichemblockeffect) blockEffect |
+| addRailgunBullet        | IIngredient item, float damage, float gravity, int[][] colorMap                                                                                                  |
+| addRailgunBullet        | IIngredient item, float damage, float gravity, [IRailgunImpact](#irailgunimpact) effect, int[][] colorMap                                                        |
+
+
+## IRailgunImpact
+Import :
+```ZenScript
+import mods.roidtweaker.immersiveengineering.IRailgunImpact;
+```
+For use with [IEGuns](#ieguns).
+
+Really just a wrapper for a `function(target as IEntity, shooter as IEntity) as bool`
+
 
 ## IWorld Expansion
 Import :
 ```ZenScript
-import crafttweaker.world.IWorld
+import crafttweaker.world.IWorld;
 ```
 | Method        | Parameters                          | Return Type              | Note                                                              |
 |---------------|-------------------------------------|--------------------------|-------------------------------------------------------------------|
@@ -89,7 +181,7 @@ Allows NBT-sensitive recipes
 
 Import :
 ```ZenScript
-import mods.immersiveengineering.MetalPress
+import mods.immersiveengineering.MetalPress;
 ```
 | Method       | Parameters                                                                    |
 |--------------|-------------------------------------------------------------------------------|
@@ -98,7 +190,7 @@ import mods.immersiveengineering.MetalPress
 ## Mineral Mix Expansion
 Import :
 ```ZenScript
-import mods.immersiveengineering.MineralMix
+import mods.immersiveengineering.MineralMix;
 ```
 | Method                  | Parameters    | ReturnType                                           |
 |-------------------------|---------------|------------------------------------------------------|
@@ -117,7 +209,7 @@ Allows easy replacement of slag in Blast Furnace and Arc Furnace recipes (all de
 
 Import :
 ```ZenScript
-import mods.immersiveengineering.SlagReplacer
+import mods.immersiveengineering.SlagReplacer;
 ```
 
 | Method  | Parameters                                                                        | Description                                                                                                                                                                             |
