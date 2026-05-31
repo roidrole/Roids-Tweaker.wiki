@@ -1,11 +1,11 @@
 Provides a way for CT to use Date objects
 
 Contains : 
-- [DateUtils](https://github.com/TCreopargh/CraftTweakerIntegration/wiki/Date#dateutils)
-- [IDate](https://github.com/TCreopargh/CraftTweakerIntegration/wiki/Date#idate)
+- [DateUtils](#dateutils)
+- [IDate](#idate)
 
 # DateUtils
-Provides utilities for the [IDate](https://github.com/TCreopargh/CraftTweakerIntegration/wiki/IDate) interface.
+Provides utilities for the [IDate](#idate) interface.
 
 Import :
 ``` ZenScript

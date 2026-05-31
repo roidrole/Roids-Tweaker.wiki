@@ -29,8 +29,8 @@ Import :
 import mods.roidtweaker.f0resources.F0RWorld;
 ```
 
-| Method          | Parameters                                                                                 | Description                                               |
-|-----------------|--------------------------------------------------------------------------------------------|-----------------------------------------------------------|
+| Method          | Parameters                                  | Description                                               |
+|-----------------|---------------------------------------------|-----------------------------------------------------------|
 | getChunkData    | [IChunkPos](IChunkPos) pos                  | Gets the ChunkData of a chunk                             |
 | setChunkData    | [IChunkPos](IChunkPos) pos, IChunkData data | Sets the ChunkData of a chunk                             |
 | removeChunkData | @Optional [IChunkPos](IChunkPos) pos        | Removes this ChunkData from the map or all if unspecified |
