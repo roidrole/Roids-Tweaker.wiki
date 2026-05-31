@@ -18,6 +18,7 @@
   * [Game Rules](Gamerules)
   * [Villager Trades](Villager)
 * [Mysty World](Misty-World.md)
+* [Nutrition](Nutrition)
 * [Nyx](Nyx-Integration)
 * [ProjectE](ProjectE)
 * [Random Things](Random-Things)
