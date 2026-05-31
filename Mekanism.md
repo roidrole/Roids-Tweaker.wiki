@@ -3,10 +3,10 @@ Allows creation of custom gasses and infusion types
 # Infusion Types
 You can add infusion types and items adding them
 
-| Method        | Parameters                                          | Description                                                                                                                                                    |
-|---------------|-----------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| AddType       | name as string, @Optional icon as string            | Creates an infusion type. Default icon is defaultDomain+":blocks/infuse/" + name.toLowerCase(). Should be called in #loader preinit or #loader contenttweaker. |
-| AddTypeObject | item as IIngredient, name as string, quantiy as int | Will loop through the items matching the ingredient, adding an entry for each one with the specified quantity.                                                 |
+| Method        | Parameters                                          | Description                                                                                                                                                        |
+|---------------|-----------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| AddType       | name as string, @Optional icon as string            | Creates an infusion type. Default icon is defaultDomain+":blocks/infuse/" + name.toLowerCase(). Should be called in `#loader preinit` or `#loader contenttweaker`. |
+| AddTypeObject | item as IIngredient, name as string, quantiy as int | Will loop through the items matching the ingredient, adding an entry for each one with the specified quantity.                                                     |
 
 If you want to localize, the translationKey is the provided name.
 
