@@ -2,6 +2,7 @@
 ## Mods
 * [Baubles](Baubles)
 * [Blood Magic](BloodMagic)
+* [Chisel](Chisel)
 * [Factory0-Resources](Factory0-Resources)
 * Forge
   * [Config files](Configuration)
