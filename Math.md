@@ -37,7 +37,7 @@ Unless otherwise stated, all Number parameters of a method must be the same
 | hypot       | double, double                              | double          | Returns `√(first²+second²)` (hypotenuse of a right triangle with inputs as catheti)         |
 | sqrt        | double                                      | double          | Square Root, `√input`                                                                       |
 | cbrt        | double                                      | double          | Cube Root `³√input`                                                                         | 
-| fastInvSqrt | double                                      | double          | Returns `1/√input`. Despite its name, is not faster than computing separately. Deprecated.  |
+| fastInvSqrt | double                                      | double          | Deprecated. Returns `1/√input`. Despite its name, is not faster than computing separately.  |
 | log         | input as double @Optional base as double    | double          | log in any base. Defaults to e.                                                             |
 | log10       | double                                      | double          | Decimal (base 10) log                                                                       |
 | exp         | exponent as double @Optional base as double | double          | exponent in any base. Defaults to e.                                                        |
