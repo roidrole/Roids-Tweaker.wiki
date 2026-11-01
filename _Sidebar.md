@@ -1,4 +1,7 @@
 # **Index**
+
+[Migration Guide](Migration-Guide)
+
 ## Mods
 * [Baubles](Baubles)
 * [Blood Magic](BloodMagic)
